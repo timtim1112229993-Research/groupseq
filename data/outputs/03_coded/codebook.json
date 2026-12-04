@@ -1,0 +1,140 @@
+{
+  "analysis_codes": [
+    "IDLE_SCAFFOLD",
+    "HELP_SCAFFOLD",
+    "IDLE_PROBE",
+    "ASK_ON",
+    "NEXT_PROBE",
+    "ASK_OFF",
+    "UPTAKE",
+    "REMINDER",
+    "HELP_PROBE",
+    "IDLE_RELEASE",
+    "NEXT_SCAFFOLD",
+    "NEXT_RELEASE",
+    "OTHER"
+  ],
+  "fine_codes_pooled": [
+    "IDLE_REDIRECT",
+    "IDLE_UNANSWERED",
+    "NEXT_REDIRECT"
+  ],
+  "pool_min_count": 8,
+  "pooled_code": "OTHER",
+  "rules": [
+    {
+      "agent_action": "scaffold",
+      "code": "IDLE_SCAFFOLD",
+      "off_topic": "",
+      "trigger": "IDLE"
+    },
+    {
+      "agent_action": "probe",
+      "code": "IDLE_PROBE",
+      "off_topic": "",
+      "trigger": "IDLE"
+    },
+    {
+      "agent_action": "release",
+      "code": "IDLE_RELEASE",
+      "off_topic": "",
+      "trigger": "IDLE"
+    },
+    {
+      "agent_action": "redirect",
+      "code": "IDLE_REDIRECT",
+      "off_topic": "",
+      "trigger": "IDLE"
+    },
+    {
+      "agent_action": "none",
+      "code": "IDLE_UNANSWERED",
+      "off_topic": "",
+      "trigger": "IDLE"
+    },
+    {
+      "agent_action": "scaffold",
+      "code": "NEXT_SCAFFOLD",
+      "off_topic": "",
+      "trigger": "NEXT"
+    },
+    {
+      "agent_action": "probe",
+      "code": "NEXT_PROBE",
+      "off_topic": "",
+      "trigger": "NEXT"
+    },
+    {
+      "agent_action": "release",
+      "code": "NEXT_RELEASE",
+      "off_topic": "",
+      "trigger": "NEXT"
+    },
+    {
+      "agent_action": "redirect",
+      "code": "NEXT_REDIRECT",
+      "off_topic": "",
+      "trigger": "NEXT"
+    },
+    {
+      "agent_action": "none",
+      "code": "NEXT_UNANSWERED",
+      "off_topic": "",
+      "trigger": "NEXT"
+    },
+    {
+      "agent_action": "scaffold",
+      "code": "HELP_SCAFFOLD",
+      "off_topic": "",
+      "trigger": "HELP"
+    },
+    {
+      "agent_action": "probe",
+      "code": "HELP_PROBE",
+      "off_topic": "",
+      "trigger": "HELP"
+    },
+    {
+      "agent_action": "release",
+      "code": "HELP_RELEASE",
+      "off_topic": "",
+      "trigger": "HELP"
+    },
+    {
+      "agent_action": "redirect",
+      "code": "HELP_REDIRECT",
+      "off_topic": "",
+      "trigger": "HELP"
+    },
+    {
+      "agent_action": "none",
+      "code": "HELP_UNANSWERED",
+      "off_topic": "",
+      "trigger": "HELP"
+    },
+    {
+      "agent_action": "reply",
+      "code": "ASK_ON",
+      "off_topic": "no",
+      "trigger": "ASK"
+    },
+    {
+      "agent_action": "reply",
+      "code": "ASK_OFF",
+      "off_topic": "yes",
+      "trigger": "ASK"
+    },
+    {
+      "agent_action": "none",
+      "code": "UPTAKE",
+      "off_topic": "",
+      "trigger": "UPTAKE"
+    },
+    {
+      "agent_action": "none",
+      "code": "REMINDER",
+      "off_topic": "",
+      "trigger": "REMINDER"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "arms": {
+    "A": 11,
+    "B": 12
+  },
+  "events": 602,
+  "events_removed_as_rapid_repeats": 112,
+  "focal_transitions": [
+    "IDLE>IDLE",
+    "HELP>HELP",
+    "ASK>ASK",
+    "NEXT>NEXT",
+    "IDLE>HELP",
+    "IDLE>NEXT",
+    "HELP>UPTAKE",
+    "UPTAKE>NEXT"
+  ],
+  "groups": 23,
+  "longest_group_events": 137,
+  "segments": 113,
+  "sizes": {
+    "permutations": 9999,
+    "resamples": 9999
+  },
+  "tied_events": 77,
+  "transitions": 579
+}

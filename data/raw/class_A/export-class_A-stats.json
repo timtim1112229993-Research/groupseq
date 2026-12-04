@@ -1,0 +1,2093 @@
+{
+  "session": {
+    "id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+    "class_name": "NSX404班科学课",
+    "task_id": "b0000000-0000-0000-0000-000000000002",
+    "join_code": "GG5IAG",
+    "teacher_pin": "GG5I",
+    "status": "ended",
+    "group_count": 12,
+    "started_at": "2026-06-25T02:01:24.592939+00:00",
+    "ended_at": "2026-06-25T08:01:52.475869+00:00"
+  },
+  "groups": [
+    {
+      "group_id": "0e7acaa0-b443-44a4-bb61-2152894708d9",
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_number": 1,
+      "group_name": "第1组",
+      "current_stage": 6,
+      "group_status": "needs_help",
+      "last_active_at": "2026-06-25T03:26:13.859917+00:00",
+      "completed_stage_count": 7,
+      "avg_completion_pct": 91,
+      "help_click_count": 5,
+      "quiz_wrong_count": 3,
+      "interaction_count": 171
+    },
+    {
+      "group_id": "c142b3ba-ff8a-4a75-ad23-44db7017df6c",
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_number": 2,
+      "group_name": "第2组",
+      "current_stage": 3,
+      "group_status": "needs_help",
+      "last_active_at": "2026-07-16T06:45:43.804416+00:00",
+      "completed_stage_count": 3,
+      "avg_completion_pct": 88,
+      "help_click_count": 5,
+      "quiz_wrong_count": 0,
+      "interaction_count": 84
+    },
+    {
+      "group_id": "fd4adf89-27f4-4272-8aeb-fbfc9707d1da",
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_number": 3,
+      "group_name": "第3组",
+      "current_stage": 3,
+      "group_status": "needs_help",
+      "last_active_at": "2026-06-25T03:23:39.793045+00:00",
+      "completed_stage_count": 3,
+      "avg_completion_pct": 74,
+      "help_click_count": 2,
+      "quiz_wrong_count": 0,
+      "interaction_count": 63
+    },
+    {
+      "group_id": "9b82dbc0-b884-4247-b8cc-8eb89bb16377",
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_number": 4,
+      "group_name": "第4组",
+      "current_stage": 1,
+      "group_status": "needs_help",
+      "last_active_at": "2026-06-25T03:22:01.983805+00:00",
+      "completed_stage_count": 1,
+      "avg_completion_pct": 80,
+      "help_click_count": 4,
+      "quiz_wrong_count": 0,
+      "interaction_count": 55
+    },
+    {
+      "group_id": "03f25c70-a445-471f-ad05-f2f62b8cd091",
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_number": 5,
+      "group_name": "第5组",
+      "current_stage": 3,
+      "group_status": "needs_help",
+      "last_active_at": "2026-06-25T03:24:41.370342+00:00",
+      "completed_stage_count": 3,
+      "avg_completion_pct": 68,
+      "help_click_count": 0,
+      "quiz_wrong_count": 0,
+      "interaction_count": 52
+    },
+    {
+      "group_id": "3206aba6-3410-4e6f-9995-8993499572fa",
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_number": 6,
+      "group_name": "第6组",
+      "current_stage": 1,
+      "group_status": "needs_help",
+      "last_active_at": "2026-06-25T02:52:34.930719+00:00",
+      "completed_stage_count": 1,
+      "avg_completion_pct": 80,
+      "help_click_count": 1,
+      "quiz_wrong_count": 0,
+      "interaction_count": 39
+    },
+    {
+      "group_id": "681d4cab-3799-46d6-9d1b-d35eaf54de6a",
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_number": 7,
+      "group_name": "第7组",
+      "current_stage": 3,
+      "group_status": "active",
+      "last_active_at": "2026-06-25T03:27:57.418685+00:00",
+      "completed_stage_count": 3,
+      "avg_completion_pct": 82,
+      "help_click_count": 0,
+      "quiz_wrong_count": 0,
+      "interaction_count": 70
+    },
+    {
+      "group_id": "9ff55182-3167-4164-83c1-5ee14e6b779c",
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_number": 8,
+      "group_name": "第8组",
+      "current_stage": 6,
+      "group_status": "active",
+      "last_active_at": "2026-06-25T03:49:43.803469+00:00",
+      "completed_stage_count": 7,
+      "avg_completion_pct": 87,
+      "help_click_count": 7,
+      "quiz_wrong_count": 1,
+      "interaction_count": 90
+    },
+    {
+      "group_id": "08d75ca0-1d48-47f6-85f3-2bbe8c536345",
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_number": 9,
+      "group_name": "第9组",
+      "current_stage": 1,
+      "group_status": "active",
+      "last_active_at": "2026-06-25T03:22:04.538161+00:00",
+      "completed_stage_count": 2,
+      "avg_completion_pct": 80,
+      "help_click_count": 4,
+      "quiz_wrong_count": 0,
+      "interaction_count": 40
+    },
+    {
+      "group_id": "71649f9b-7c66-4a20-99ff-908b4862b776",
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_number": 10,
+      "group_name": "第10组",
+      "current_stage": 2,
+      "group_status": "needs_help",
+      "last_active_at": "2026-06-25T03:27:34.463412+00:00",
+      "completed_stage_count": 3,
+      "avg_completion_pct": 82,
+      "help_click_count": 0,
+      "quiz_wrong_count": 0,
+      "interaction_count": 58
+    },
+    {
+      "group_id": "c23341cf-fe42-40c0-938f-6adcd375d60b",
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_number": 11,
+      "group_name": "第11组",
+      "current_stage": 2,
+      "group_status": "needs_help",
+      "last_active_at": "2026-06-25T03:11:35.101445+00:00",
+      "completed_stage_count": 2,
+      "avg_completion_pct": 60,
+      "help_click_count": 12,
+      "quiz_wrong_count": 0,
+      "interaction_count": 55
+    },
+    {
+      "group_id": "51d33ce8-f8e3-49df-aaee-78c17718ded9",
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_number": 12,
+      "group_name": "第12组",
+      "current_stage": 0,
+      "group_status": "needs_help",
+      "last_active_at": "2026-06-25T03:53:53.804257+00:00",
+      "completed_stage_count": 0,
+      "avg_completion_pct": 50,
+      "help_click_count": 0,
+      "quiz_wrong_count": 0,
+      "interaction_count": 15
+    }
+  ],
+  "quiz_summary": [
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "0e7acaa0-b443-44a4-bb61-2152894708d9",
+      "group_name": "第1组",
+      "quiz_type": null,
+      "answered": 1,
+      "correct": 0,
+      "wrong": 1
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "c23341cf-fe42-40c0-938f-6adcd375d60b",
+      "group_name": "第11组",
+      "quiz_type": null,
+      "answered": 1,
+      "correct": 0,
+      "wrong": 1
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "08d75ca0-1d48-47f6-85f3-2bbe8c536345",
+      "group_name": "第9组",
+      "quiz_type": null,
+      "answered": 1,
+      "correct": 0,
+      "wrong": 1
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "03f25c70-a445-471f-ad05-f2f62b8cd091",
+      "group_name": "第5组",
+      "quiz_type": null,
+      "answered": 1,
+      "correct": 0,
+      "wrong": 1
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "71649f9b-7c66-4a20-99ff-908b4862b776",
+      "group_name": "第10组",
+      "quiz_type": null,
+      "answered": 1,
+      "correct": 0,
+      "wrong": 1
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "9b82dbc0-b884-4247-b8cc-8eb89bb16377",
+      "group_name": "第4组",
+      "quiz_type": null,
+      "answered": 1,
+      "correct": 0,
+      "wrong": 1
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "51d33ce8-f8e3-49df-aaee-78c17718ded9",
+      "group_name": "第12组",
+      "quiz_type": null,
+      "answered": 1,
+      "correct": 0,
+      "wrong": 1
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "c142b3ba-ff8a-4a75-ad23-44db7017df6c",
+      "group_name": "第2组",
+      "quiz_type": null,
+      "answered": 1,
+      "correct": 0,
+      "wrong": 1
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "9ff55182-3167-4164-83c1-5ee14e6b779c",
+      "group_name": "第8组",
+      "quiz_type": null,
+      "answered": 1,
+      "correct": 0,
+      "wrong": 1
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "681d4cab-3799-46d6-9d1b-d35eaf54de6a",
+      "group_name": "第7组",
+      "quiz_type": null,
+      "answered": 1,
+      "correct": 0,
+      "wrong": 1
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "3206aba6-3410-4e6f-9995-8993499572fa",
+      "group_name": "第6组",
+      "quiz_type": null,
+      "answered": 1,
+      "correct": 0,
+      "wrong": 1
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "fd4adf89-27f4-4272-8aeb-fbfc9707d1da",
+      "group_name": "第3组",
+      "quiz_type": null,
+      "answered": 1,
+      "correct": 0,
+      "wrong": 1
+    }
+  ],
+  "agent_summary": [
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "681d4cab-3799-46d6-9d1b-d35eaf54de6a",
+      "action": "scaffold",
+      "cnt": 4
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "3206aba6-3410-4e6f-9995-8993499572fa",
+      "action": "scaffold",
+      "cnt": 3
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "681d4cab-3799-46d6-9d1b-d35eaf54de6a",
+      "action": "probe",
+      "cnt": 6
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "681d4cab-3799-46d6-9d1b-d35eaf54de6a",
+      "action": "release",
+      "cnt": 3
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "03f25c70-a445-471f-ad05-f2f62b8cd091",
+      "action": "probe",
+      "cnt": 3
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "71649f9b-7c66-4a20-99ff-908b4862b776",
+      "action": "scaffold",
+      "cnt": 4
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "08d75ca0-1d48-47f6-85f3-2bbe8c536345",
+      "action": "scaffold",
+      "cnt": 5
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "03f25c70-a445-471f-ad05-f2f62b8cd091",
+      "action": "scaffold",
+      "cnt": 4
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "c23341cf-fe42-40c0-938f-6adcd375d60b",
+      "action": "scaffold",
+      "cnt": 15
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "9b82dbc0-b884-4247-b8cc-8eb89bb16377",
+      "action": "probe",
+      "cnt": 3
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "08d75ca0-1d48-47f6-85f3-2bbe8c536345",
+      "action": "release",
+      "cnt": 1
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "9ff55182-3167-4164-83c1-5ee14e6b779c",
+      "action": "probe",
+      "cnt": 11
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "51d33ce8-f8e3-49df-aaee-78c17718ded9",
+      "action": "probe",
+      "cnt": 1
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "c23341cf-fe42-40c0-938f-6adcd375d60b",
+      "action": "probe",
+      "cnt": 2
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "9ff55182-3167-4164-83c1-5ee14e6b779c",
+      "action": "release",
+      "cnt": 2
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "0e7acaa0-b443-44a4-bb61-2152894708d9",
+      "action": "scaffold",
+      "cnt": 16
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "71649f9b-7c66-4a20-99ff-908b4862b776",
+      "action": "probe",
+      "cnt": 2
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "08d75ca0-1d48-47f6-85f3-2bbe8c536345",
+      "action": "probe",
+      "cnt": 3
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "51d33ce8-f8e3-49df-aaee-78c17718ded9",
+      "action": "scaffold",
+      "cnt": 9
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "fd4adf89-27f4-4272-8aeb-fbfc9707d1da",
+      "action": "probe",
+      "cnt": 8
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "fd4adf89-27f4-4272-8aeb-fbfc9707d1da",
+      "action": "release",
+      "cnt": 2
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "9ff55182-3167-4164-83c1-5ee14e6b779c",
+      "action": "scaffold",
+      "cnt": 9
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "c142b3ba-ff8a-4a75-ad23-44db7017df6c",
+      "action": "probe",
+      "cnt": 4
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "c142b3ba-ff8a-4a75-ad23-44db7017df6c",
+      "action": "release",
+      "cnt": 3
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "c142b3ba-ff8a-4a75-ad23-44db7017df6c",
+      "action": "scaffold",
+      "cnt": 12
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "3206aba6-3410-4e6f-9995-8993499572fa",
+      "action": "probe",
+      "cnt": 1
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "fd4adf89-27f4-4272-8aeb-fbfc9707d1da",
+      "action": "scaffold",
+      "cnt": 6
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "03f25c70-a445-471f-ad05-f2f62b8cd091",
+      "action": "release",
+      "cnt": 2
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "0e7acaa0-b443-44a4-bb61-2152894708d9",
+      "action": "probe",
+      "cnt": 8
+    },
+    {
+      "session_id": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "group_id": "9b82dbc0-b884-4247-b8cc-8eb89bb16377",
+      "action": "scaffold",
+      "cnt": 9
+    }
+  ],
+  "stage_submissions": [
+    {
+      "id": "75cc0720-225b-44b2-a637-ed404d010a6f",
+      "group_id": "c23341cf-fe42-40c0-938f-6adcd375d60b",
+      "stage": 0,
+      "stage_key": "pretest",
+      "form_data": {
+        "answers": {
+          "q1": [
+            "clay",
+            "loam",
+            "sand"
+          ],
+          "q2": [
+            "grain",
+            "color",
+            "smell",
+            "touch"
+          ],
+          "q3": [
+            "water",
+            "time"
+          ],
+          "q4": [
+            "light",
+            "moisture",
+            "method",
+            "fertilizer"
+          ]
+        },
+        "sceneRead": true,
+        "quizAnswered": 4
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:41:23.017543+00:00",
+      "updated_at": "2026-06-25T02:41:23.017543+00:00"
+    },
+    {
+      "id": "5ce57d86-c83a-4e25-a76a-88ffb6c7ac1f",
+      "group_id": "71649f9b-7c66-4a20-99ff-908b4862b776",
+      "stage": 0,
+      "stage_key": "pretest",
+      "form_data": {
+        "answers": {
+          "q1": [
+            "clay",
+            "loam",
+            "sand"
+          ],
+          "q2": [
+            "grain",
+            "color",
+            "smell",
+            "touch",
+            "other"
+          ],
+          "q3": [
+            "water",
+            "soil"
+          ],
+          "q4": [
+            "light",
+            "moisture",
+            "soil",
+            "fertilizer",
+            "method",
+            "maturity"
+          ]
+        },
+        "sceneRead": true,
+        "quizAnswered": 4
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:44:29.944101+00:00",
+      "updated_at": "2026-06-25T02:44:29.944101+00:00"
+    },
+    {
+      "id": "2d0476b4-ac17-433b-ab42-eef943bc1223",
+      "group_id": "51d33ce8-f8e3-49df-aaee-78c17718ded9",
+      "stage": 0,
+      "stage_key": "pretest",
+      "form_data": {
+        "answers": {},
+        "sceneRead": true,
+        "quizAnswered": 0
+      },
+      "completion_rate": 0.5,
+      "is_completed": false,
+      "completed_at": null,
+      "updated_at": "2026-06-25T03:52:00.746406+00:00"
+    },
+    {
+      "id": "c745b70d-b877-472f-9573-a57df168bbb7",
+      "group_id": "fd4adf89-27f4-4272-8aeb-fbfc9707d1da",
+      "stage": 0,
+      "stage_key": "pretest",
+      "form_data": {
+        "answers": {
+          "q1": [
+            "clay",
+            "loam",
+            "sand",
+            "other"
+          ],
+          "q2": [
+            "grain",
+            "color",
+            "smell",
+            "touch",
+            "other"
+          ],
+          "q3": [
+            "soil",
+            "time",
+            "water",
+            "container"
+          ],
+          "q4": [
+            "variety",
+            "light",
+            "moisture",
+            "soil",
+            "fertilizer",
+            "method",
+            "other",
+            "maturity"
+          ]
+        },
+        "sceneRead": true,
+        "quizAnswered": 4
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:30:00.038555+00:00",
+      "updated_at": "2026-06-25T02:30:00.038555+00:00"
+    },
+    {
+      "id": "a9e5d53e-902d-4753-b7ee-c539ecf82085",
+      "group_id": "03f25c70-a445-471f-ad05-f2f62b8cd091",
+      "stage": 0,
+      "stage_key": "pretest",
+      "form_data": {
+        "answers": {
+          "q1": [
+            "clay",
+            "loam",
+            "sand"
+          ],
+          "q2": [
+            "humus",
+            "touch",
+            "smell",
+            "color",
+            "grain",
+            "animals"
+          ],
+          "q3": [
+            "soil",
+            "water",
+            "time"
+          ],
+          "q4": [
+            "variety",
+            "light",
+            "moisture",
+            "soil",
+            "fertilizer",
+            "method",
+            "other"
+          ]
+        },
+        "sceneRead": true,
+        "quizAnswered": 4
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:42:42.173407+00:00",
+      "updated_at": "2026-06-25T02:42:42.173407+00:00"
+    },
+    {
+      "id": "6a1c4bcd-f63f-47d5-a0d7-7ae24a695603",
+      "group_id": "3206aba6-3410-4e6f-9995-8993499572fa",
+      "stage": 0,
+      "stage_key": "pretest",
+      "form_data": {
+        "answers": {
+          "q1": [
+            "loam",
+            "sand",
+            "clay",
+            "other"
+          ],
+          "q2": [
+            "grain",
+            "color",
+            "smell",
+            "touch",
+            "humus",
+            "animals",
+            "other"
+          ],
+          "q3": [
+            "soil",
+            "time",
+            "container",
+            "water"
+          ],
+          "q4": [
+            "variety",
+            "light",
+            "moisture",
+            "soil",
+            "fertilizer",
+            "maturity",
+            "method",
+            "other"
+          ]
+        },
+        "sceneRead": true,
+        "quizAnswered": 4
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:30:37.627581+00:00",
+      "updated_at": "2026-06-25T02:30:37.627581+00:00"
+    },
+    {
+      "id": "31345b83-c5fc-49c1-9c69-706d84e4bd53",
+      "group_id": "9ff55182-3167-4164-83c1-5ee14e6b779c",
+      "stage": 0,
+      "stage_key": "pretest",
+      "form_data": {
+        "answers": {
+          "q1": [
+            "clay",
+            "loam",
+            "sand"
+          ],
+          "q2": [
+            "grain",
+            "color",
+            "smell",
+            "touch"
+          ],
+          "q3": [
+            "water",
+            "time",
+            "container"
+          ],
+          "q4": [
+            "light",
+            "moisture",
+            "soil",
+            "fertilizer",
+            "method"
+          ]
+        },
+        "sceneRead": true,
+        "quizAnswered": 4
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:29:52.844475+00:00",
+      "updated_at": "2026-06-25T02:29:52.844475+00:00"
+    },
+    {
+      "id": "42112e15-8b06-4903-bef7-88e53b24bacf",
+      "group_id": "c142b3ba-ff8a-4a75-ad23-44db7017df6c",
+      "stage": 0,
+      "stage_key": "pretest",
+      "form_data": {
+        "answers": {
+          "q1": [
+            "clay",
+            "loam",
+            "sand"
+          ],
+          "q2": [
+            "grain",
+            "color",
+            "smell",
+            "touch"
+          ],
+          "q3": [
+            "water",
+            "time",
+            "container",
+            "soil"
+          ],
+          "q4": [
+            "variety",
+            "moisture",
+            "soil",
+            "fertilizer",
+            "light",
+            "maturity",
+            "method"
+          ]
+        },
+        "sceneRead": true,
+        "quizAnswered": 4
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:30:40.876719+00:00",
+      "updated_at": "2026-06-25T02:30:40.876719+00:00"
+    },
+    {
+      "id": "0d6b47e0-1fca-40ef-aff3-6eec99d36b8f",
+      "group_id": "0e7acaa0-b443-44a4-bb61-2152894708d9",
+      "stage": 0,
+      "stage_key": "pretest",
+      "form_data": {
+        "answers": {
+          "q1": [
+            "loam",
+            "sand",
+            "clay"
+          ],
+          "q2": [
+            "grain",
+            "color",
+            "smell",
+            "touch",
+            "humus"
+          ],
+          "q3": [
+            "water",
+            "time"
+          ],
+          "q4": [
+            "light",
+            "soil",
+            "moisture",
+            "fertilizer",
+            "method"
+          ]
+        },
+        "sceneRead": true,
+        "quizAnswered": 4
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:30:29.752742+00:00",
+      "updated_at": "2026-06-25T02:30:29.752742+00:00"
+    },
+    {
+      "id": "7a44e98b-9c39-4c05-89d4-45a50bf5bbae",
+      "group_id": "681d4cab-3799-46d6-9d1b-d35eaf54de6a",
+      "stage": 0,
+      "stage_key": "pretest",
+      "form_data": {
+        "answers": {
+          "q1": [
+            "clay",
+            "loam",
+            "sand"
+          ],
+          "q2": [
+            "grain",
+            "color",
+            "smell",
+            "touch",
+            "humus",
+            "animals"
+          ],
+          "q3": [
+            "soil",
+            "water",
+            "container",
+            "time"
+          ],
+          "q4": [
+            "variety",
+            "light",
+            "moisture",
+            "soil",
+            "fertilizer",
+            "maturity",
+            "method"
+          ]
+        },
+        "sceneRead": true,
+        "quizAnswered": 4
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:30:14.607669+00:00",
+      "updated_at": "2026-06-25T02:30:14.607669+00:00"
+    },
+    {
+      "id": "412534ef-c76e-4411-9a2f-3fef3cc5c2b7",
+      "group_id": "9b82dbc0-b884-4247-b8cc-8eb89bb16377",
+      "stage": 0,
+      "stage_key": "pretest",
+      "form_data": {
+        "answers": {
+          "q1": [
+            "clay",
+            "loam",
+            "sand",
+            "other"
+          ],
+          "q2": [
+            "grain",
+            "color",
+            "smell",
+            "touch",
+            "humus",
+            "animals",
+            "other"
+          ],
+          "q3": [
+            "soil",
+            "water",
+            "container",
+            "time"
+          ],
+          "q4": [
+            "variety",
+            "light",
+            "soil",
+            "moisture",
+            "maturity",
+            "method",
+            "other",
+            "fertilizer"
+          ]
+        },
+        "sceneRead": true,
+        "quizAnswered": 4
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:30:48.992162+00:00",
+      "updated_at": "2026-06-25T02:30:48.992162+00:00"
+    },
+    {
+      "id": "028f6515-a812-4c6a-9714-799107a29791",
+      "group_id": "08d75ca0-1d48-47f6-85f3-2bbe8c536345",
+      "stage": 0,
+      "stage_key": "pretest",
+      "form_data": {
+        "answers": {
+          "q1": [
+            "loam",
+            "clay",
+            "sand"
+          ],
+          "q2": [
+            "grain",
+            "color",
+            "smell",
+            "touch"
+          ],
+          "q3": [
+            "soil",
+            "water",
+            "time"
+          ],
+          "q4": [
+            "light",
+            "variety",
+            "moisture",
+            "soil",
+            "fertilizer",
+            "maturity",
+            "method"
+          ]
+        },
+        "sceneRead": true,
+        "quizAnswered": 4
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:41:17.00428+00:00",
+      "updated_at": "2026-06-25T02:41:17.00428+00:00"
+    },
+    {
+      "id": "3310c729-ecd7-48c5-8eda-9593ae0124ea",
+      "group_id": "9b82dbc0-b884-4247-b8cc-8eb89bb16377",
+      "stage": 1,
+      "stage_key": "observe",
+      "form_data": {
+        "hasPhoto": false,
+        "activeSoil": 2,
+        "observeDims": 4,
+        "soilRecords": {
+          "1": {
+            "dims": [
+              "偏黄",
+              "松散",
+              "无气味",
+              "容易成团"
+            ],
+            "sentence": "我观察到：1号土壤偏黄，颗粒松散，无气味，容易成团。"
+          }
+        },
+        "completedSoils": 1
+      },
+      "completion_rate": 0.6,
+      "is_completed": false,
+      "completed_at": null,
+      "updated_at": "2026-06-25T03:21:51.15447+00:00"
+    },
+    {
+      "id": "60137e29-b84c-4a54-b0ce-8ffcfa871972",
+      "group_id": "fd4adf89-27f4-4272-8aeb-fbfc9707d1da",
+      "stage": 1,
+      "stage_key": "observe",
+      "form_data": {
+        "hasPhoto": false,
+        "activeSoil": 4,
+        "observeDims": 17,
+        "soilRecords": {
+          "1": {
+            "dims": [
+              "偏黄",
+              "松散",
+              "不容易成团",
+              "有气味"
+            ],
+            "sentence": "我观察到：1号土壤偏黄，颗粒松散，有气味，不容易成团。"
+          },
+          "2": {
+            "dims": [
+              "偏黑",
+              "粗糙",
+              "有气味",
+              "不容易成团"
+            ],
+            "sentence": "我观察到：2号土壤偏黑，颗粒粗糙，有气味，不容易成团。"
+          },
+          "3": {
+            "dims": [
+              "偏黄",
+              "黏",
+              "有气味",
+              "容易成团"
+            ],
+            "sentence": "我观察到：3号土壤偏黄，颗粒黏，有气味，容易成团。"
+          },
+          "4": {
+            "dims": [
+              "偏黄",
+              "粗糙",
+              "有气味",
+              "不容易成团",
+              "松散"
+            ],
+            "sentence": "我观察到：4号土壤偏黄，颗粒粗糙、松散，有气味，不容易成团。"
+          }
+        },
+        "completedSoils": 4
+      },
+      "completion_rate": 0.8,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:46:38.549108+00:00",
+      "updated_at": "2026-06-25T02:51:06.251984+00:00"
+    },
+    {
+      "id": "63af482b-0272-4ccc-9470-26a29e5171b8",
+      "group_id": "08d75ca0-1d48-47f6-85f3-2bbe8c536345",
+      "stage": 1,
+      "stage_key": "observe",
+      "form_data": {
+        "hasPhoto": false,
+        "activeSoil": 2,
+        "observeDims": 15,
+        "soilRecords": {
+          "1": {
+            "dims": [
+              "偏黄",
+              "细腻",
+              "松散",
+              "无气味",
+              "不容易成团"
+            ],
+            "sentence": "我观察到：1号土壤偏黄，颗粒细腻、松散，无气味，不容易成团。"
+          },
+          "2": {
+            "dims": [
+              "颜色深",
+              "粗糙",
+              "偏黑",
+              "松散",
+              "有气味",
+              "不容易成团"
+            ],
+            "sentence": "我观察到：2号土壤颜色深，颗粒粗糙、松散，有气味，不容易成团。"
+          },
+          "3": {
+            "dims": [
+              "偏黄",
+              "粗糙",
+              "无气味",
+              "不容易成团"
+            ],
+            "sentence": "我观察到：3号土壤偏黄，颗粒粗糙，无气味，不容易成团。"
+          }
+        },
+        "completedSoils": 3
+      },
+      "completion_rate": 0.6,
+      "is_completed": true,
+      "completed_at": "2026-06-25T03:22:01.2442+00:00",
+      "updated_at": "2026-06-25T03:22:01.2442+00:00"
+    },
+    {
+      "id": "75478111-e3ce-40db-aeec-acb7e22632dc",
+      "group_id": "03f25c70-a445-471f-ad05-f2f62b8cd091",
+      "stage": 1,
+      "stage_key": "observe",
+      "form_data": {
+        "hasPhoto": false,
+        "activeSoil": 4,
+        "observeDims": 24,
+        "soilRecords": {
+          "1": {
+            "dims": [
+              "颜色浅",
+              "偏黄",
+              "细腻",
+              "松散",
+              "无气味",
+              "不容易成团"
+            ],
+            "sentence": "我观察到：1号土壤颜色浅，颗粒细腻、松散，无气味，不容易成团。"
+          },
+          "2": {
+            "dims": [
+              "颜色深",
+              "偏黑",
+              "粗糙",
+              "松散",
+              "有气味",
+              "容易成团"
+            ],
+            "sentence": "我观察到：2号土壤颜色深，颗粒粗糙、松散，有气味，容易成团。"
+          },
+          "3": {
+            "dims": [
+              "颜色深",
+              "偏黄",
+              "粗糙",
+              "黏",
+              "无气味",
+              "容易成团"
+            ],
+            "sentence": "我观察到：3号土壤颜色深，颗粒粗糙、黏，无气味，容易成团。"
+          },
+          "4": {
+            "dims": [
+              "颜色深",
+              "偏黄",
+              "松散",
+              "粗糙",
+              "无气味",
+              "容易成团"
+            ],
+            "sentence": "我观察到：4号土壤颜色深，颗粒松散、粗糙，无气味，容易成团。"
+          }
+        },
+        "completedSoils": 4
+      },
+      "completion_rate": 0.8,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:47:09.694675+00:00",
+      "updated_at": "2026-06-25T03:22:03.323786+00:00"
+    },
+    {
+      "id": "e773cc3c-2f96-44a4-bbc4-bfaeddd0fc17",
+      "group_id": "681d4cab-3799-46d6-9d1b-d35eaf54de6a",
+      "stage": 1,
+      "stage_key": "observe",
+      "form_data": {
+        "hasPhoto": false,
+        "activeSoil": 4,
+        "observeDims": 20,
+        "soilRecords": {
+          "1": {
+            "dims": [
+              "偏黄",
+              "细腻",
+              "无气味",
+              "不容易成团",
+              "颜色浅"
+            ],
+            "sentence": "我观察到：1号土壤偏黄，颗粒细腻，无气味，不容易成团。"
+          },
+          "2": {
+            "dims": [
+              "偏黑",
+              "颜色深",
+              "粗糙",
+              "有气味",
+              "不容易成团"
+            ],
+            "sentence": "我观察到：2号土壤偏黑，颗粒粗糙，有气味，不容易成团。"
+          },
+          "3": {
+            "dims": [
+              "偏黄",
+              "颜色深",
+              "粗糙",
+              "无气味",
+              "不容易成团"
+            ],
+            "sentence": "我观察到：3号土壤偏黄，颗粒粗糙，无气味，不容易成团。"
+          },
+          "4": {
+            "dims": [
+              "偏黄",
+              "颜色深",
+              "粗糙",
+              "有气味",
+              "容易成团"
+            ],
+            "sentence": "我观察到：4号土壤偏黄，颗粒粗糙，有气味，容易成团。"
+          }
+        },
+        "completedSoils": 4
+      },
+      "completion_rate": 0.8,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:44:25.603606+00:00",
+      "updated_at": "2026-06-25T03:19:40.842184+00:00"
+    },
+    {
+      "id": "cfdc7784-3dda-4479-a17f-c7efc5e9fd32",
+      "group_id": "9ff55182-3167-4164-83c1-5ee14e6b779c",
+      "stage": 1,
+      "stage_key": "observe",
+      "form_data": {
+        "hasPhoto": true,
+        "activeSoil": 3,
+        "observeDims": 12,
+        "soilRecords": {
+          "1": {
+            "dims": [
+              "偏黄",
+              "细腻",
+              "有气味",
+              "容易成团"
+            ],
+            "sentence": "我观察到：1号土壤偏黄，颗粒细腻，有气味，容易成团。"
+          },
+          "2": {
+            "dims": [
+              "颜色深",
+              "粗糙",
+              "无气味",
+              "不容易成团"
+            ],
+            "sentence": "我观察到：2号土壤颜色深，颗粒粗糙，无气味，不容易成团。"
+          },
+          "3": {
+            "dims": [
+              "颜色浅",
+              "松散",
+              "无气味",
+              "不容易成团"
+            ],
+            "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/5989bb60-2e07-4ffa-b890-7e341c48dca9/9ff55182-3167-4164-83c1-5ee14e6b779c/1782356029488.jpg",
+            "sentence": "我观察到：3号土壤颜色浅，颗粒松散，无气味，不容易成团。"
+          }
+        },
+        "completedSoils": 3
+      },
+      "completion_rate": 0.8,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:45:33.424982+00:00",
+      "updated_at": "2026-06-25T03:20:12.192243+00:00"
+    },
+    {
+      "id": "ae24241e-f9c3-4b21-9db5-d02df13d53ab",
+      "group_id": "0e7acaa0-b443-44a4-bb61-2152894708d9",
+      "stage": 1,
+      "stage_key": "observe",
+      "form_data": {
+        "hasPhoto": true,
+        "activeSoil": 1,
+        "observeDims": 14,
+        "soilRecords": {
+          "1": {
+            "dims": [
+              "偏黄",
+              "细腻",
+              "黏",
+              "无气味",
+              "不容易成团"
+            ],
+            "caption": "1号土壤偏黄",
+            "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/5989bb60-2e07-4ffa-b890-7e341c48dca9/0e7acaa0-b443-44a4-bb61-2152894708d9/1782355424778.jpg",
+            "sentence": "我观察到：1号土壤偏黄，颗粒细腻、黏，无气味，不容易成团。"
+          },
+          "2": {
+            "dims": [
+              "偏黑",
+              "粗糙",
+              "有气味",
+              "松散",
+              "容易成团"
+            ],
+            "sentence": "我观察到：2号土壤偏黑，颗粒粗糙、松散，有气味，容易成团。"
+          },
+          "3": {
+            "dims": [
+              "颜色浅",
+              "粗糙",
+              "无气味",
+              "不容易成团"
+            ],
+            "sentence": "我观察到：3号土壤颜色浅，颗粒粗糙，无气味，不容易成团。"
+          }
+        },
+        "completedSoils": 3
+      },
+      "completion_rate": 0.8,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:44:18.025383+00:00",
+      "updated_at": "2026-06-25T02:44:18.025383+00:00"
+    },
+    {
+      "id": "f9db401d-f8b4-4d3a-a665-8fa49a1b7ddf",
+      "group_id": "c23341cf-fe42-40c0-938f-6adcd375d60b",
+      "stage": 1,
+      "stage_key": "observe",
+      "form_data": {
+        "hasPhoto": true,
+        "activeSoil": 3,
+        "observeDims": 12,
+        "soilRecords": {
+          "1": {
+            "dims": [
+              "偏黄",
+              "无气味",
+              "容易成团",
+              "松散"
+            ],
+            "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/5989bb60-2e07-4ffa-b890-7e341c48dca9/c23341cf-fe42-40c0-938f-6adcd375d60b/1782355379549.jpg",
+            "sentence": "我观察到：1号土壤偏黄，颗粒松散，无气味，容易成团。"
+          },
+          "2": {
+            "dims": [
+              "颜色深",
+              "有气味",
+              "不容易成团",
+              "细腻"
+            ],
+            "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/5989bb60-2e07-4ffa-b890-7e341c48dca9/c23341cf-fe42-40c0-938f-6adcd375d60b/1782355427888.jpg",
+            "sentence": "我观察到：2号土壤颜色深，颗粒细腻，有气味，不容易成团。"
+          },
+          "3": {
+            "dims": [
+              "偏黄",
+              "粗糙",
+              "无气味",
+              "容易成团"
+            ],
+            "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/5989bb60-2e07-4ffa-b890-7e341c48dca9/c23341cf-fe42-40c0-938f-6adcd375d60b/1782355479123.jpg",
+            "sentence": "我观察到：3号土壤偏黄，颗粒粗糙，无气味，容易成团。"
+          }
+        },
+        "completedSoils": 3
+      },
+      "completion_rate": 0.8,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:44:59.966869+00:00",
+      "updated_at": "2026-06-25T02:44:59.966869+00:00"
+    },
+    {
+      "id": "08532ec9-7ac8-4d71-b674-c5509d66b129",
+      "group_id": "0e7acaa0-b443-44a4-bb61-2152894708d9",
+      "stage": 2,
+      "stage_key": "guess",
+      "form_data": {
+        "guess": "我觉得 1 号土更 更黏、更松散、渗水更快，因为我观察到 1号土壤：偏黄、细腻、黏、无气味、不容易成团。",
+        "trait": "更黏、更松散、渗水更快",
+        "reason": "1号土壤：偏黄、细腻、黏、无气味、不容易成团",
+        "source": "实验中发现过",
+        "traits": [
+          "更黏",
+          "更松散",
+          "渗水更快"
+        ],
+        "soilNum": "1",
+        "soilTraits": {
+          "1": [
+            "更黏",
+            "更松散",
+            "渗水更快"
+          ],
+          "2": [
+            "渗水更慢",
+            "更容易成团",
+            "更黏"
+          ],
+          "3": [
+            "渗水更快",
+            "颗粒更粗",
+            "更松散"
+          ]
+        }
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:53:43.504727+00:00",
+      "updated_at": "2026-06-25T02:53:43.504727+00:00"
+    },
+    {
+      "id": "0f2aa27a-7812-4dc7-b84d-cad877502712",
+      "group_id": "3206aba6-3410-4e6f-9995-8993499572fa",
+      "stage": 1,
+      "stage_key": "observe",
+      "form_data": {
+        "hasPhoto": true,
+        "activeSoil": 3,
+        "observeDims": 12,
+        "soilRecords": {
+          "1": {
+            "dims": [
+              "颜色浅",
+              "偏黄",
+              "细腻",
+              "松散",
+              "有气味",
+              "不容易成团"
+            ],
+            "caption": "根据我们的观察这个土非常松散之间空隙非常大渗水性很好",
+            "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/5989bb60-2e07-4ffa-b890-7e341c48dca9/3206aba6-3410-4e6f-9995-8993499572fa/1782355354075.jpg",
+            "sentence": "我观察到：1号土壤颜色浅，颗粒细腻、松散，有气味，不容易成团。"
+          },
+          "2": {
+            "dims": [
+              "颜色深",
+              "偏黑",
+              "粗糙",
+              "松散",
+              "有气味",
+              "不容易成团"
+            ],
+            "caption": "我发现这里面有很多动植物残骸这恰好能说明很多水稻之类植物在里面生长可以满足他们的营养需求",
+            "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/5989bb60-2e07-4ffa-b890-7e341c48dca9/3206aba6-3410-4e6f-9995-8993499572fa/1782355445084.jpg",
+            "sentence": "我观察到：2号土壤颜色深，颗粒粗糙、松散，有气味，不容易成团。"
+          }
+        },
+        "completedSoils": 2
+      },
+      "completion_rate": 0.6,
+      "is_completed": false,
+      "completed_at": null,
+      "updated_at": "2026-06-25T02:44:41.577055+00:00"
+    },
+    {
+      "id": "1e4f7752-3d95-4da1-ba81-5bb5dd013691",
+      "group_id": "71649f9b-7c66-4a20-99ff-908b4862b776",
+      "stage": 1,
+      "stage_key": "observe",
+      "form_data": {
+        "hasPhoto": true,
+        "activeSoil": 3,
+        "observeDims": 14,
+        "soilRecords": {
+          "1": {
+            "dims": [
+              "偏黄",
+              "松散",
+              "无气味"
+            ],
+            "caption": "偏黄",
+            "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/5989bb60-2e07-4ffa-b890-7e341c48dca9/71649f9b-7c66-4a20-99ff-908b4862b776/1782355634864.jpg",
+            "sentence": "我观察到：1号土壤偏黄，颗粒松散，无气味。"
+          },
+          "2": {
+            "dims": [
+              "颜色深",
+              "偏黑",
+              "黏",
+              "粗糙",
+              "有气味",
+              "容易成团"
+            ],
+            "sentence": "我观察到：2号土壤颜色深，颗粒黏、粗糙，有气味，容易成团。"
+          },
+          "3": {
+            "dims": [
+              "颜色浅",
+              "细腻",
+              "松散",
+              "无气味",
+              "不容易成团"
+            ],
+            "sentence": "我观察到：3号土壤颜色浅，颗粒细腻、松散，无气味，不容易成团。"
+          }
+        },
+        "completedSoils": 3
+      },
+      "completion_rate": 0.8,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:49:40.805802+00:00",
+      "updated_at": "2026-06-25T02:49:40.805802+00:00"
+    },
+    {
+      "id": "d57c4543-0d1f-41a1-b1c6-393ce0e24977",
+      "group_id": "0e7acaa0-b443-44a4-bb61-2152894708d9",
+      "stage": 4,
+      "stage_key": "drain_exp",
+      "form_data": {
+        "finding": "",
+        "preQuiz": "水量一样、土壤一样多",
+        "results": {
+          "1": "慢",
+          "2": "中等",
+          "3": "渗水快",
+          "4": "中等"
+        },
+        "hasPhoto": true,
+        "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/5989bb60-2e07-4ffa-b890-7e341c48dca9/0e7acaa0-b443-44a4-bb61-2152894708d9/1782357453313.jpg",
+        "fairItems": [
+          "每种土壤数量一样",
+          "每次倒入水量一样",
+          "观察时间一样"
+        ],
+        "guessCompare": "",
+        "videoWatched": true,
+        "drainRecorded": 4,
+        "fairnessChecked": 3
+      },
+      "completion_rate": 0.8,
+      "is_completed": true,
+      "completed_at": "2026-06-25T03:17:37.185272+00:00",
+      "updated_at": "2026-06-25T03:17:37.185272+00:00"
+    },
+    {
+      "id": "e46468a2-e509-4c39-9bab-95d514ad2f11",
+      "group_id": "71649f9b-7c66-4a20-99ff-908b4862b776",
+      "stage": 2,
+      "stage_key": "guess",
+      "form_data": {
+        "guess": "1渗水更快、更松散",
+        "trait": "渗水更快、更松散",
+        "reason": "1号土壤：偏黄、松散、无气味",
+        "source": "实验中发现过",
+        "traits": [
+          "渗水更快",
+          "更松散"
+        ],
+        "soilNum": "1",
+        "soilTraits": {
+          "1": [
+            "渗水更快",
+            "更松散"
+          ]
+        }
+      },
+      "completion_rate": 0.666666666666667,
+      "is_completed": true,
+      "completed_at": "2026-06-25T03:26:40.471705+00:00",
+      "updated_at": "2026-06-25T03:26:40.471705+00:00"
+    },
+    {
+      "id": "637fd833-de2d-441b-8600-fef2c0e276b1",
+      "group_id": "0e7acaa0-b443-44a4-bb61-2152894708d9",
+      "stage": 3,
+      "stage_key": "sticky_exp",
+      "form_data": {
+        "finding": "1因为实验中看到______颗粒大__",
+        "results": {
+          "1": "很黏",
+          "2": "有点黏",
+          "3": "不太黏"
+        },
+        "hasPhoto": true,
+        "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/5989bb60-2e07-4ffa-b890-7e341c48dca9/0e7acaa0-b443-44a4-bb61-2152894708d9/1782356269826.jpg",
+        "fairItems": [
+          "每次加的水量一样",
+          "比较的时间一样",
+          "揉捏的次数一样"
+        ],
+        "stickyRecorded": 3,
+        "fairnessChecked": 3
+      },
+      "completion_rate": 0.75,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:58:30.475549+00:00",
+      "updated_at": "2026-06-25T02:58:30.475549+00:00"
+    },
+    {
+      "id": "a8e1b673-01af-49ba-8cce-17567c89abae",
+      "group_id": "c23341cf-fe42-40c0-938f-6adcd375d60b",
+      "stage": 2,
+      "stage_key": "guess",
+      "form_data": {
+        "guess": "",
+        "trait": "",
+        "reason": "",
+        "source": "",
+        "traits": [],
+        "soilNum": "",
+        "soilTraits": {}
+      },
+      "completion_rate": 0,
+      "is_completed": false,
+      "completed_at": null,
+      "updated_at": "2026-06-25T02:59:56.955531+00:00"
+    },
+    {
+      "id": "27e0f62e-f984-46cd-aacc-22af94c0ad3f",
+      "group_id": "9ff55182-3167-4164-83c1-5ee14e6b779c",
+      "stage": 3,
+      "stage_key": "sticky_exp",
+      "form_data": {
+        "finding": "1他的颗粒最细",
+        "results": {},
+        "hasPhoto": true,
+        "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/5989bb60-2e07-4ffa-b890-7e341c48dca9/9ff55182-3167-4164-83c1-5ee14e6b779c/1782357700765.jpg",
+        "fairItems": [
+          "每种土的数量一样",
+          "每次加的水量一样",
+          "揉捏的次数一样",
+          "比较的时间一样",
+          "尽量同一个人操作"
+        ],
+        "stickyRecorded": 0,
+        "fairnessChecked": 5
+      },
+      "completion_rate": 0.75,
+      "is_completed": true,
+      "completed_at": "2026-06-25T03:22:39.484642+00:00",
+      "updated_at": "2026-06-25T03:22:39.484642+00:00"
+    },
+    {
+      "id": "cb21b1d8-2792-4187-be95-74ab81e086c0",
+      "group_id": "0e7acaa0-b443-44a4-bb61-2152894708d9",
+      "stage": 5,
+      "stage_key": "evidence",
+      "form_data": {
+        "seeBox": "我看到 4 号土颜色较深、颗粒较细。",
+        "explain": "在这次实验中，我们看到_土壤的渗水性不同___。",
+        "thinkBox": "这可能说明 3 号土黏性更强。",
+        "gameAnswer": "",
+        "gameResult": "",
+        "evidenceSource": "observe",
+        "linkedEvidence": true,
+        "evidenceStrength": "强"
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T03:23:44.785634+00:00",
+      "updated_at": "2026-06-25T03:23:44.785634+00:00"
+    },
+    {
+      "id": "de13491e-afaa-4ffd-9bc3-87361ae8682c",
+      "group_id": "fd4adf89-27f4-4272-8aeb-fbfc9707d1da",
+      "stage": 3,
+      "stage_key": "sticky_exp",
+      "form_data": {
+        "finding": "________。",
+        "results": {},
+        "hasPhoto": false,
+        "fairItems": [
+          "每种土的数量一样",
+          "每次加的水量一样",
+          "揉捏的次数一样",
+          "比较的时间一样",
+          "尽量同一个人操作"
+        ],
+        "stickyRecorded": 0,
+        "fairnessChecked": 5
+      },
+      "completion_rate": 0.5,
+      "is_completed": false,
+      "completed_at": null,
+      "updated_at": "2026-06-25T03:20:51.537475+00:00"
+    },
+    {
+      "id": "ee96856d-3a9b-4a97-8ff5-c4328fac1c33",
+      "group_id": "fd4adf89-27f4-4272-8aeb-fbfc9707d1da",
+      "stage": 2,
+      "stage_key": "guess",
+      "form_data": {
+        "guess": "4更黏、渗水更快、更容易成团",
+        "trait": "更黏、渗水更快、更容易成团",
+        "reason": "",
+        "source": "",
+        "traits": [
+          "更黏",
+          "渗水更快",
+          "更容易成团"
+        ],
+        "soilNum": "4",
+        "soilTraits": {
+          "1": [
+            "更黏",
+            "渗水更慢",
+            "更容易成团"
+          ],
+          "2": [
+            "更松散",
+            "渗水更慢",
+            "颗粒更粗"
+          ],
+          "3": [
+            "更黏",
+            "更容易成团",
+            "渗水更慢"
+          ],
+          "4": [
+            "更黏",
+            "渗水更快",
+            "更容易成团"
+          ]
+        }
+      },
+      "completion_rate": 0.666666666666667,
+      "is_completed": true,
+      "completed_at": "2026-06-25T03:20:08.263848+00:00",
+      "updated_at": "2026-06-25T03:20:08.263848+00:00"
+    },
+    {
+      "id": "8fce0996-0350-4d5c-a939-44dfb508c415",
+      "group_id": "c142b3ba-ff8a-4a75-ad23-44db7017df6c",
+      "stage": 2,
+      "stage_key": "guess",
+      "form_data": {
+        "guess": "我觉得 1 号土更 更黏、渗水更慢、更容易成团，因为我观察到 1号土壤：细腻、有气味、容易成团、颜色浅、偏黄、黏。",
+        "trait": "更松散、渗水更快、颗粒更粗",
+        "reason": "2号土壤：颜色深、粗糙、有气味、不容易成团",
+        "source": "实验中发现过",
+        "traits": [
+          "更松散",
+          "渗水更快",
+          "颗粒更粗"
+        ],
+        "soilNum": "3",
+        "soilTraits": {
+          "1": [
+            "更黏",
+            "渗水更慢",
+            "更容易成团"
+          ],
+          "2": [
+            "更松散",
+            "渗水更快",
+            "渗水更慢",
+            "更黏"
+          ],
+          "3": [
+            "更松散",
+            "渗水更快",
+            "颗粒更粗"
+          ]
+        }
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T03:22:02.946171+00:00",
+      "updated_at": "2026-06-25T03:22:02.946171+00:00"
+    },
+    {
+      "id": "1d77841f-14a3-4e1a-8587-6cdb79df623f",
+      "group_id": "681d4cab-3799-46d6-9d1b-d35eaf54de6a",
+      "stage": 2,
+      "stage_key": "guess",
+      "form_data": {
+        "guess": "1渗水更慢、更松散、更黏",
+        "trait": "渗水更慢、更松散、更黏",
+        "reason": "1号土壤：偏黄、细腻、无气味、不容易成团、颜色浅",
+        "source": "以前的生活经验",
+        "traits": [
+          "渗水更慢",
+          "更松散",
+          "更黏"
+        ],
+        "soilNum": "1",
+        "soilTraits": {
+          "1": [
+            "渗水更慢",
+            "更松散",
+            "更黏"
+          ]
+        }
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T03:24:29.862807+00:00",
+      "updated_at": "2026-06-25T03:24:29.862807+00:00"
+    },
+    {
+      "id": "b4dae110-821d-45b4-905c-b802e61b4e30",
+      "group_id": "c142b3ba-ff8a-4a75-ad23-44db7017df6c",
+      "stage": 1,
+      "stage_key": "observe",
+      "form_data": {
+        "hasPhoto": true,
+        "activeSoil": 4,
+        "observeDims": 19,
+        "soilRecords": {
+          "1": {
+            "dims": [
+              "细腻",
+              "有气味",
+              "容易成团",
+              "颜色浅",
+              "偏黄",
+              "黏"
+            ],
+            "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/5989bb60-2e07-4ffa-b890-7e341c48dca9/c142b3ba-ff8a-4a75-ad23-44db7017df6c/1782355418602.jpg",
+            "sentence": "我观察到：1号土壤颜色浅，颗粒细腻、黏，有气味，容易成团。"
+          },
+          "2": {
+            "dims": [
+              "颜色深",
+              "粗糙",
+              "有气味",
+              "不容易成团"
+            ],
+            "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/5989bb60-2e07-4ffa-b890-7e341c48dca9/c142b3ba-ff8a-4a75-ad23-44db7017df6c/1782355467632.jpg",
+            "sentence": "我观察到：2号土壤颜色深，颗粒粗糙，有气味，不容易成团。"
+          },
+          "3": {
+            "dims": [
+              "偏黄",
+              "粗糙",
+              "有气味",
+              "不容易成团"
+            ],
+            "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/5989bb60-2e07-4ffa-b890-7e341c48dca9/c142b3ba-ff8a-4a75-ad23-44db7017df6c/1782356037324.jpg",
+            "sentence": "我观察到：3号土壤偏黄，颗粒粗糙，有气味，不容易成团。"
+          },
+          "4": {
+            "dims": [
+              "颜色深",
+              "粗糙",
+              "松散",
+              "有气味",
+              "不容易成团"
+            ],
+            "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/5989bb60-2e07-4ffa-b890-7e341c48dca9/c142b3ba-ff8a-4a75-ad23-44db7017df6c/1782357339449.jpg",
+            "sentence": "我观察到：4号土壤颜色深，颗粒粗糙、松散，有气味，不容易成团。"
+          }
+        },
+        "completedSoils": 4
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T02:45:56.38951+00:00",
+      "updated_at": "2026-06-25T03:19:54.206259+00:00"
+    },
+    {
+      "id": "a4392ccf-ebc4-4e23-b8fc-c1d05b00fa92",
+      "group_id": "9ff55182-3167-4164-83c1-5ee14e6b779c",
+      "stage": 2,
+      "stage_key": "guess",
+      "form_data": {
+        "guess": "我觉得 1 号土更 渗水更慢、更容易成团、更黏，因为我观察到 1号土壤：偏黄、细腻、有气味、容易成团。",
+        "trait": "渗水更慢、更容易成团、更黏",
+        "reason": "1号土壤：偏黄、细腻、有气味、容易成团",
+        "source": "老师或资料讲过",
+        "traits": [
+          "渗水更慢",
+          "更容易成团",
+          "更黏"
+        ],
+        "soilNum": "1",
+        "soilTraits": {
+          "1": [
+            "渗水更慢",
+            "更容易成团",
+            "更黏"
+          ]
+        }
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T03:20:57.601858+00:00",
+      "updated_at": "2026-06-25T03:20:57.601858+00:00"
+    },
+    {
+      "id": "a4433d07-9415-42f4-b708-0c942dd935d9",
+      "group_id": "9ff55182-3167-4164-83c1-5ee14e6b779c",
+      "stage": 4,
+      "stage_key": "drain_exp",
+      "form_data": {
+        "finding": "水最先流出来",
+        "preQuiz": "土壤一样多、水量一样、同时观察",
+        "results": {
+          "1": "中等",
+          "2": "慢",
+          "3": "渗水快",
+          "4": "渗水快"
+        },
+        "hasPhoto": false,
+        "fairItems": [
+          "观察时间一样",
+          "每种土壤数量一样",
+          "每次倒入水量一样",
+          "每个装置一样",
+          "同时开始观察"
+        ],
+        "guessCompare": "",
+        "videoWatched": true,
+        "drainRecorded": 4,
+        "fairnessChecked": 5
+      },
+      "completion_rate": 0.8,
+      "is_completed": true,
+      "completed_at": "2026-06-25T03:47:46.75687+00:00",
+      "updated_at": "2026-06-25T03:47:46.75687+00:00"
+    },
+    {
+      "id": "1384ea2d-506c-44a4-9e56-a4083916b363",
+      "group_id": "0e7acaa0-b443-44a4-bb61-2152894708d9",
+      "stage": 6,
+      "stage_key": "conclusion",
+      "form_data": {
+        "after": "一开始我觉得____。通过实验，我看到____。现在我更确定____。",
+        "crops": {
+          "玉米": {
+            "soil": "loam"
+          },
+          "白菜": {
+            "soil": "loam"
+          },
+          "红薯": {
+            "soil": "sand"
+          },
+          "花生": {
+            "soil": "sand"
+          },
+          "莲藕": {
+            "soil": "clay"
+          },
+          "西瓜": {
+            "soil": "sand"
+          }
+        },
+        "changeReason": "我根据实验证据进行了反思。",
+        "cropsMatched": 6,
+        "correctMatchCount": 6
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T03:26:12.209253+00:00",
+      "updated_at": "2026-06-25T03:26:12.209253+00:00"
+    },
+    {
+      "id": "9568a4ae-3e10-4fe0-be1a-2aa0db2b4f50",
+      "group_id": "9ff55182-3167-4164-83c1-5ee14e6b779c",
+      "stage": 5,
+      "stage_key": "evidence",
+      "form_data": {
+        "seeBox": "我看到 1 号土的水最先流出来。",
+        "explain": "",
+        "thinkBox": "这可能说明 1 号土渗水性强。",
+        "gameAnswer": "A",
+        "gameResult": "A 是看到的事实，B 是根据事实想到的解释。",
+        "evidenceSource": "observe",
+        "linkedEvidence": true,
+        "evidenceStrength": "强"
+      },
+      "completion_rate": 0.75,
+      "is_completed": true,
+      "completed_at": "2026-06-25T03:48:30.866107+00:00",
+      "updated_at": "2026-06-25T03:48:30.866107+00:00"
+    },
+    {
+      "id": "af1d061d-2024-4842-b13a-d782c729cb02",
+      "group_id": "03f25c70-a445-471f-ad05-f2f62b8cd091",
+      "stage": 2,
+      "stage_key": "guess",
+      "form_data": {
+        "guess": "4更松散、渗水更快、颗粒更粗",
+        "trait": "更松散、渗水更快、颗粒更粗",
+        "reason": "",
+        "source": "",
+        "traits": [
+          "更松散",
+          "渗水更快",
+          "颗粒更粗"
+        ],
+        "soilNum": "4",
+        "soilTraits": {
+          "1": [
+            "渗水更慢",
+            "更黏",
+            "更容易成团"
+          ],
+          "2": [
+            "更松散",
+            "渗水更慢",
+            "颗粒更粗"
+          ],
+          "3": [
+            "渗水更快",
+            "更容易成团",
+            "更黏"
+          ],
+          "4": [
+            "更松散",
+            "渗水更快",
+            "颗粒更粗"
+          ]
+        }
+      },
+      "completion_rate": 0.666666666666667,
+      "is_completed": true,
+      "completed_at": "2026-06-25T03:24:04.402805+00:00",
+      "updated_at": "2026-06-25T03:24:04.402805+00:00"
+    },
+    {
+      "id": "d95ec292-b5a6-4298-9701-695649c2dc50",
+      "group_id": "681d4cab-3799-46d6-9d1b-d35eaf54de6a",
+      "stage": 3,
+      "stage_key": "sticky_exp",
+      "form_data": {
+        "finding": "2很细腻",
+        "results": {
+          "2": "有点黏"
+        },
+        "hasPhoto": false,
+        "fairItems": [
+          "每种土的数量一样",
+          "每次加的水量一样",
+          "揉捏的次数一样",
+          "比较的时间一样",
+          "尽量同一个人操作"
+        ],
+        "stickyRecorded": 1,
+        "fairnessChecked": 5
+      },
+      "completion_rate": 0.5,
+      "is_completed": false,
+      "completed_at": null,
+      "updated_at": "2026-06-25T03:27:06.741283+00:00"
+    },
+    {
+      "id": "05425aee-180f-4657-bb85-b67d5cbcc2e7",
+      "group_id": "03f25c70-a445-471f-ad05-f2f62b8cd091",
+      "stage": 3,
+      "stage_key": "sticky_exp",
+      "form_data": {
+        "finding": "",
+        "results": {},
+        "hasPhoto": false,
+        "fairItems": [
+          "每种土的数量一样",
+          "每次加的水量一样",
+          "比较的时间一样",
+          "尽量同一个人操作"
+        ],
+        "stickyRecorded": 0,
+        "fairnessChecked": 4
+      },
+      "completion_rate": 0.25,
+      "is_completed": false,
+      "completed_at": null,
+      "updated_at": "2026-06-25T03:24:27.212202+00:00"
+    },
+    {
+      "id": "c1e01b2b-6096-46ab-9325-640c0e681f88",
+      "group_id": "c142b3ba-ff8a-4a75-ad23-44db7017df6c",
+      "stage": 3,
+      "stage_key": "sticky_exp",
+      "form_data": {
+        "finding": "",
+        "results": {},
+        "hasPhoto": false,
+        "fairItems": [],
+        "findingReason": "",
+        "stickyRecorded": 0,
+        "fairnessChecked": 0
+      },
+      "completion_rate": 0.5,
+      "is_completed": false,
+      "completed_at": null,
+      "updated_at": "2026-07-16T06:34:44.262676+00:00"
+    },
+    {
+      "id": "be0723b5-f266-402c-adbe-1a02230ced90",
+      "group_id": "9ff55182-3167-4164-83c1-5ee14e6b779c",
+      "stage": 6,
+      "stage_key": "conclusion",
+      "form_data": {
+        "after": "一开始我觉得____。通过实验，我看到____。现在我更确定____。",
+        "crops": {
+          "玉米": {
+            "soil": "loam"
+          },
+          "白菜": {
+            "soil": "loam"
+          },
+          "红薯": {
+            "soil": "sand"
+          },
+          "花生": {
+            "soil": "sand"
+          },
+          "莲藕": {
+            "soil": "clay"
+          },
+          "西瓜": {
+            "soil": "sand"
+          }
+        },
+        "changeReason": "!我根据实验证据进行了反思。",
+        "cropsMatched": 6,
+        "correctMatchCount": 6
+      },
+      "completion_rate": 1,
+      "is_completed": true,
+      "completed_at": "2026-06-25T03:49:42.217785+00:00",
+      "updated_at": "2026-06-25T03:49:42.217785+00:00"
+    }
+  ]
+}

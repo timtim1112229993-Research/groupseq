@@ -1,0 +1,6 @@
+test,vectors,units,statistic,p
+N1_segment_label,segment,113,0.09612383053131493,0.3415
+N2_group_label,unit_length,23,0.11644752000322635,0.2317
+N3_group_studentised,unit_length,23,2.600115300674329,0.2865
+N2_group_label,unscaled,23,0.16328062695081097,0.1382
+N3_group_studentised,unscaled,23,2.486623175195378,0.3019

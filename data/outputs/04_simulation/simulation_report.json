@@ -1,0 +1,14 @@
+{
+  "cells": 303,
+  "cells_by_arm": {
+    "calibrated": 3,
+    "controlled": 270,
+    "network": 30
+  },
+  "size": {
+    "permutations": 4999,
+    "replications": 2000,
+    "resamples": 1999
+  },
+  "trial": false
+}

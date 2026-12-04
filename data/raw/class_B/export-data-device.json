@@ -1,0 +1,5749 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-07-16T08:30:25.011Z",
+  "runs": {
+    "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b": {
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "experimentTitle": "比较不同的土壤",
+      "groupName": "第1组",
+      "sessionCode": "9a466723-b101-48c4-8b2a-2177a0595955",
+      "startedAt": "2026-06-24T08:28:40.977Z",
+      "lastActiveAt": "2026-06-24T13:50:54.542Z",
+      "stages": {
+        "0": {
+          "formData": {
+            "quizAnswered": 4,
+            "sceneRead": true
+          },
+          "completionRate": 1,
+          "completed": true,
+          "updatedAt": "2026-06-24T08:29:00.820Z"
+        },
+        "1": {
+          "formData": {
+            "soilRecords": {
+              "1": {
+                "dims": [
+                  "颜色深",
+                  "细腻",
+                  "无气味",
+                  "不容易成团"
+                ],
+                "sentence": "我观察到：1号土壤颜色深，颗粒细腻，无气味，不容易成团。"
+              },
+              "2": {
+                "dims": [
+                  "颜色浅",
+                  "细腻",
+                  "无气味",
+                  "不容易成团"
+                ],
+                "sentence": "我观察到：2号土壤颜色浅，颗粒细腻，无气味，不容易成团。"
+              },
+              "4": {
+                "dims": [
+                  "颜色浅",
+                  "黏",
+                  "无气味",
+                  "不容易成团"
+                ],
+                "sentence": "我观察到：4号土壤颜色浅，颗粒黏，无气味，不容易成团。",
+                "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/9a466723-b101-48c4-8b2a-2177a0595955/9d694932-cc6f-4a1b-a1f7-46f04b2bf82b/1782289932395.jpg",
+                "caption": "1"
+              }
+            },
+            "completedSoils": 3,
+            "hasPhoto": true,
+            "activeSoil": 1,
+            "observeDims": 12
+          },
+          "completionRate": 0.8,
+          "completed": true,
+          "updatedAt": "2026-06-24T08:32:58.157Z"
+        },
+        "2": {
+          "formData": {
+            "soilNum": "4",
+            "trait": "渗水更慢",
+            "reason": "2号土壤：颜色浅、细腻、无气味、不容易成团",
+            "source": "实验中发现过",
+            "guess": "4渗水更慢"
+          },
+          "completionRate": 1,
+          "completed": true,
+          "updatedAt": "2026-06-24T08:34:49.746Z"
+        },
+        "3": {
+          "formData": {
+            "fairnessChecked": 5,
+            "stickyRecorded": 4,
+            "results": {
+              "1": "有点黏",
+              "2": "不太黏",
+              "3": "有点黏",
+              "4": "有点黏"
+            },
+            "hasPhoto": false,
+            "finding": "44号土最黏，因为它有一定黏性，但不算很强。"
+          },
+          "completionRate": 0.75,
+          "completed": true,
+          "updatedAt": "2026-06-24T08:37:11.183Z"
+        },
+        "4": {
+          "formData": {
+            "videoWatched": true,
+            "preQuiz": "土壤一样多、同时观察",
+            "fairnessChecked": 3,
+            "drainRecorded": 1,
+            "results": {
+              "2": "中等"
+            },
+            "hasPhoto": false,
+            "finding": "1水最先流出来",
+            "guessCompare": ""
+          },
+          "completionRate": 0.6,
+          "completed": true,
+          "updatedAt": "2026-06-24T08:38:13.755Z"
+        },
+        "5": {
+          "formData": {
+            "linkedEvidence": true,
+            "evidenceSource": "drain",
+            "seeBox": "我看到 4 号土颜色较深、颗粒较细。",
+            "thinkBox": "这可能说明颗粒较大的土更容易让水通过。",
+            "explain": "1",
+            "evidenceStrength": "强"
+          },
+          "completionRate": 0.75,
+          "completed": true,
+          "updatedAt": "2026-06-24T08:38:32.453Z"
+        },
+        "6": {
+          "formData": {
+            "cropsMatched": 5,
+            "correctMatchCount": 2,
+            "crops": {
+              "玉米": {
+                "soil": "clay"
+              },
+              "莲藕": {
+                "soil": "loam"
+              },
+              "西瓜": {
+                "soil": "clay"
+              },
+              "白菜": {
+                "soil": "loam"
+              },
+              "花生": {
+                "soil": "sand"
+              }
+            },
+            "after": "一开始我觉得__1__。通过实验，我看到__1__。现在我更确定___1_。",
+            "changeReason": "我根据实验证据进行了反思。11"
+          },
+          "completionRate": 0.75,
+          "completed": true,
+          "updatedAt": "2026-06-24T08:40:50.109Z"
+        }
+      }
+    },
+    "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319": {
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "experimentTitle": "比较不同的土壤",
+      "groupName": "第7组",
+      "sessionCode": "9a466723-b101-48c4-8b2a-2177a0595955",
+      "startedAt": "2026-06-24T13:51:08.316Z",
+      "lastActiveAt": "2026-06-24T14:15:14.837Z",
+      "stages": {
+        "0": {
+          "formData": {
+            "quizAnswered": 4,
+            "sceneRead": true
+          },
+          "completionRate": 1,
+          "completed": true,
+          "updatedAt": "2026-06-24T13:54:03.781Z"
+        },
+        "1": {
+          "formData": {
+            "soilRecords": {
+              "1": {
+                "dims": [
+                  "颜色浅",
+                  "粗糙",
+                  "无气味",
+                  "不容易成团"
+                ],
+                "sentence": "我观察到：1号土壤颜色浅，颗粒粗糙，无气味，不容易成团。"
+              },
+              "2": {
+                "dims": [
+                  "颜色浅",
+                  "松散",
+                  "无气味",
+                  "容易成团"
+                ],
+                "sentence": "我观察到：2号土壤颜色浅，颗粒松散，无气味，容易成团。"
+              },
+              "3": {
+                "dims": [
+                  "偏黄",
+                  "细腻",
+                  "有气味",
+                  "容易成团"
+                ],
+                "sentence": "我观察到：3号土壤偏黄，颗粒细腻，有气味，容易成团。"
+              },
+              "4": {
+                "dims": [
+                  "偏黄",
+                  "细腻",
+                  "有气味",
+                  "容易成团"
+                ],
+                "sentence": "我观察到：4号土壤偏黄，颗粒细腻，有气味，容易成团。",
+                "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/9a466723-b101-48c4-8b2a-2177a0595955/74ae531b-54d0-46b6-b06d-8c3e5458e319/1782309369442.jpg",
+                "caption": "1号土壤比较黏，2号土壤不粘"
+              }
+            },
+            "completedSoils": 4,
+            "hasPhoto": true,
+            "activeSoil": 1,
+            "observeDims": 16
+          },
+          "completionRate": 1,
+          "completed": true,
+          "updatedAt": "2026-06-24T13:57:25.701Z"
+        },
+        "2": {
+          "formData": {
+            "soilNum": "4",
+            "trait": "渗水更快",
+            "reason": "3号土壤：偏黄、细腻、有气味、容易成团",
+            "source": "以前的生活经验",
+            "guess": "我觉得 4 号土更 渗水更快，因为我观察到 3号土壤：偏黄、细腻、有气味、容易成团。"
+          },
+          "completionRate": 1,
+          "completed": true,
+          "updatedAt": "2026-06-24T14:02:00.963Z"
+        },
+        "3": {
+          "formData": {
+            "fairnessChecked": 5,
+            "stickyRecorded": 4,
+            "results": {
+              "1": "很黏",
+              "2": "很黏",
+              "3": "有点黏",
+              "4": "不太黏"
+            },
+            "hasPhoto": true,
+            "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/9a466723-b101-48c4-8b2a-2177a0595955/74ae531b-54d0-46b6-b06d-8c3e5458e319/1782309895404.jpg",
+            "finding": "4因为实验中看到___3号比较黏_____"
+          },
+          "completionRate": 1,
+          "completed": true,
+          "updatedAt": "2026-06-24T14:05:26.832Z"
+        },
+        "4": {
+          "formData": {
+            "videoWatched": true,
+            "preQuiz": "土壤一样多、同时观察",
+            "fairnessChecked": 5,
+            "drainRecorded": 4,
+            "results": {
+              "1": "渗水快",
+              "2": "中等",
+              "3": "慢",
+              "4": "渗水快"
+            },
+            "hasPhoto": true,
+            "photoUrl": "https://qehkiryayrsnzxfrippa.supabase.co/storage/v1/object/public/evidence/9a466723-b101-48c4-8b2a-2177a0595955/74ae531b-54d0-46b6-b06d-8c3e5458e319/1782309994244.jpg",
+            "finding": "1如图所示",
+            "guessCompare": "不支持"
+          },
+          "completionRate": 1,
+          "completed": true,
+          "updatedAt": "2026-06-24T14:07:17.059Z"
+        },
+        "5": {
+          "formData": {
+            "linkedEvidence": true,
+            "evidenceSource": "drain",
+            "seeBox": "我看到 3 号土最容易粘成团。",
+            "thinkBox": "这可能说明 1 号土渗水性强。",
+            "explain": "在这次实验中，我们看到__4号渗水最快____。这可能说明__砂质土____。",
+            "evidenceStrength": "强"
+          },
+          "completionRate": 1,
+          "completed": true,
+          "updatedAt": "2026-06-24T14:11:42.893Z"
+        },
+        "6": {
+          "formData": {
+            "cropsMatched": 6,
+            "correctMatchCount": 6,
+            "crops": {
+              "玉米": {
+                "soil": "loam"
+              },
+              "莲藕": {
+                "soil": "clay"
+              },
+              "红薯": {
+                "soil": "sand"
+              },
+              "西瓜": {
+                "soil": "sand"
+              },
+              "白菜": {
+                "soil": "loam"
+              },
+              "花生": {
+                "soil": "sand"
+              }
+            },
+            "after": "一开始我觉得____。通过实验，我发现不同土壤的黏性和渗水性不一样。现在我觉得不同作物需要不同的土壤。",
+            "changeReason": "我根据实验证据进行了反思。"
+          },
+          "completionRate": 1,
+          "completed": true,
+          "updatedAt": "2026-06-24T14:14:35.314Z"
+        }
+      }
+    },
+    "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0": {
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "experimentTitle": "比较不同的土壤",
+      "groupName": "第9组",
+      "sessionCode": "9a466723-b101-48c4-8b2a-2177a0595955",
+      "startedAt": "2026-06-24T14:21:07.638Z",
+      "lastActiveAt": "2026-06-25T04:12:41.026Z",
+      "stages": {
+        "0": {
+          "formData": {
+            "quizAnswered": 4,
+            "sceneRead": true
+          },
+          "completionRate": 1,
+          "completed": true,
+          "updatedAt": "2026-06-24T14:22:59.815Z"
+        },
+        "1": {
+          "formData": {
+            "soilRecords": {},
+            "completedSoils": 0,
+            "hasPhoto": false,
+            "activeSoil": 1,
+            "observeDims": 0
+          },
+          "completionRate": 0,
+          "completed": false,
+          "updatedAt": "2026-06-25T04:12:39.990Z"
+        }
+      }
+    },
+    "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51": {
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "experimentTitle": "比较不同的土壤",
+      "groupName": "第6组",
+      "sessionCode": "9a466723-b101-48c4-8b2a-2177a0595955",
+      "startedAt": "2026-06-25T04:12:58.343Z",
+      "lastActiveAt": "2026-06-25T07:45:38.881Z",
+      "stages": {
+        "0": {
+          "formData": {
+            "quizAnswered": 3,
+            "sceneRead": true,
+            "answers": {
+              "q1": [
+                "clay"
+              ],
+              "q2": [
+                "grain"
+              ],
+              "q3": [
+                "soil"
+              ]
+            }
+          },
+          "completionRate": 1,
+          "completed": true,
+          "updatedAt": "2026-06-25T04:15:55.807Z"
+        },
+        "1": {
+          "formData": {
+            "soilRecords": {
+              "1": {
+                "dims": [
+                  "细腻",
+                  "无气味",
+                  "容易成团"
+                ],
+                "sentence": "我观察到：1号土壤颗粒细腻，无气味，容易成团。"
+              },
+              "2": {
+                "dims": [
+                  "颜色浅",
+                  "粗糙",
+                  "无气味",
+                  "不容易成团"
+                ],
+                "sentence": "我观察到：2号土壤颜色浅，颗粒粗糙，无气味，不容易成团。"
+              },
+              "3": {
+                "dims": [
+                  "颜色浅",
+                  "粗糙",
+                  "不容易成团",
+                  "无气味"
+                ],
+                "sentence": "我观察到：3号土壤颜色浅，颗粒粗糙，无气味，不容易成团。"
+              },
+              "4": {
+                "dims": [
+                  "偏黑",
+                  "细腻",
+                  "无气味"
+                ],
+                "sentence": "我观察到：4号土壤偏黑，颗粒细腻，无气味。"
+              }
+            },
+            "completedSoils": 4,
+            "hasPhoto": false,
+            "activeSoil": 4,
+            "observeDims": 14
+          },
+          "completionRate": 0.8,
+          "completed": true,
+          "updatedAt": "2026-06-25T04:20:19.170Z"
+        },
+        "2": {
+          "formData": {
+            "soilNum": "2",
+            "traits": [],
+            "soilTraits": {},
+            "trait": "",
+            "reason": "2号土壤：颜色浅、粗糙、无气味、不容易成团",
+            "source": "以前的生活经验",
+            "guess": "2"
+          },
+          "completionRate": 0.6666666666666666,
+          "completed": true,
+          "updatedAt": "2026-06-25T04:21:51.163Z"
+        },
+        "3": {
+          "formData": {
+            "fairnessChecked": 5,
+            "fairItems": [
+              "每种土的数量一样",
+              "每次加的水量一样",
+              "揉捏的次数一样",
+              "比较的时间一样",
+              "尽量同一个人操作"
+            ],
+            "stickyRecorded": 4,
+            "results": {
+              "1": "有点黏",
+              "2": "很黏",
+              "3": "不太黏",
+              "4": "有点黏"
+            },
+            "hasPhoto": false,
+            "finding": "4号土最黏，因为它有一定黏性，但不算很强。",
+            "findingReason": ""
+          },
+          "completionRate": 0.75,
+          "completed": true,
+          "updatedAt": "2026-06-25T04:24:41.626Z"
+        },
+        "4": {
+          "formData": {
+            "videoWatched": true,
+            "preQuiz": "水量一样",
+            "fairnessChecked": 3,
+            "fairItems": [
+              "每种土壤数量一样",
+              "每个装置一样",
+              "同时开始观察"
+            ],
+            "drainRecorded": 4,
+            "results": {
+              "1": "中等",
+              "2": "渗水快",
+              "3": "渗水快",
+              "4": "中等"
+            },
+            "hasPhoto": false,
+            "finding": "水最先流出来",
+            "guessCompare": "支持"
+          },
+          "completionRate": 0.8,
+          "completed": true,
+          "updatedAt": "2026-06-25T04:26:13.100Z"
+        },
+        "5": {
+          "formData": {
+            "linkedEvidence": true,
+            "evidenceSource": "observe",
+            "seeBox": "我看到 1 号土的水最先流出来。",
+            "thinkBox": "这可能说明 3 号土黏性更强。",
+            "explain": "",
+            "evidenceStrength": "强",
+            "gameAnswer": "",
+            "gameResult": ""
+          },
+          "completionRate": 0.75,
+          "completed": true,
+          "updatedAt": "2026-06-25T04:26:37.075Z"
+        }
+      }
+    },
+    "soil-3994ffe2-2833-4d2d-8775-4d6d0f82111e-0cb4b1ed-ca7f-4533-87bf-bcb11a4d243b": {
+      "runId": "soil-3994ffe2-2833-4d2d-8775-4d6d0f82111e-0cb4b1ed-ca7f-4533-87bf-bcb11a4d243b",
+      "experiment": "soil",
+      "experimentTitle": "比较不同的土壤",
+      "groupName": "第7组",
+      "sessionCode": "3994ffe2-2833-4d2d-8775-4d6d0f82111e",
+      "startedAt": "2026-07-15T06:35:55.940Z",
+      "lastActiveAt": "2026-07-15T06:35:56.696Z",
+      "stages": {}
+    },
+    "soil-3994ffe2-2833-4d2d-8775-4d6d0f82111e-3cda829e-a152-45d1-9d7c-2b73f9728635": {
+      "runId": "soil-3994ffe2-2833-4d2d-8775-4d6d0f82111e-3cda829e-a152-45d1-9d7c-2b73f9728635",
+      "experiment": "soil",
+      "experimentTitle": "比较不同的土壤",
+      "groupName": "第2组",
+      "sessionCode": "3994ffe2-2833-4d2d-8775-4d6d0f82111e",
+      "startedAt": "2026-07-15T06:36:07.291Z",
+      "lastActiveAt": "2026-07-15T06:36:08.291Z",
+      "stages": {}
+    },
+    "soil-37f7f07f-d473-4343-9cde-64ce0b8e9d69-d7d01ecc-37da-49da-acbc-dc7e8b3e06cc": {
+      "runId": "soil-37f7f07f-d473-4343-9cde-64ce0b8e9d69-d7d01ecc-37da-49da-acbc-dc7e8b3e06cc",
+      "experiment": "soil",
+      "experimentTitle": "比较不同的土壤",
+      "groupName": "第6组",
+      "sessionCode": "37f7f07f-d473-4343-9cde-64ce0b8e9d69",
+      "startedAt": "2026-07-16T02:18:32.666Z",
+      "lastActiveAt": "2026-07-16T02:19:13.181Z",
+      "stages": {
+        "0": {
+          "formData": {
+            "quizAnswered": 3,
+            "sceneRead": true,
+            "answers": {
+              "q4": [
+                "fertilizer"
+              ],
+              "q2": [
+                "other",
+                "color"
+              ],
+              "q1": [
+                "other"
+              ]
+            }
+          },
+          "completionRate": 1,
+          "completed": true,
+          "updatedAt": "2026-07-16T02:18:50.164Z"
+        },
+        "1": {
+          "formData": {
+            "soilRecords": {
+              "1": {
+                "dims": [
+                  "松散",
+                  "无气味",
+                  "不容易成团"
+                ],
+                "sentence": "我观察到：1号土壤颗粒松散，无气味，不容易成团。"
+              }
+            },
+            "completedSoils": 1,
+            "hasPhoto": false,
+            "activeSoil": 1,
+            "observeDims": 3
+          },
+          "completionRate": 0.2,
+          "completed": false,
+          "updatedAt": "2026-07-16T02:19:12.164Z"
+        }
+      }
+    },
+    "soil-5989bb60-2e07-4ffa-b890-7e341c48dca9-c142b3ba-ff8a-4a75-ad23-44db7017df6c": {
+      "runId": "soil-5989bb60-2e07-4ffa-b890-7e341c48dca9-c142b3ba-ff8a-4a75-ad23-44db7017df6c",
+      "experiment": "soil",
+      "experimentTitle": "比较不同的土壤",
+      "groupName": "第2组",
+      "sessionCode": "5989bb60-2e07-4ffa-b890-7e341c48dca9",
+      "startedAt": "2026-07-16T06:34:39.227Z",
+      "lastActiveAt": "2026-07-16T06:45:19.623Z",
+      "stages": {
+        "3": {
+          "formData": {
+            "fairnessChecked": 0,
+            "fairItems": [],
+            "stickyRecorded": 0,
+            "results": {},
+            "hasPhoto": false,
+            "finding": "",
+            "findingReason": ""
+          },
+          "completionRate": 0,
+          "completed": false,
+          "updatedAt": "2026-07-16T06:34:42.731Z"
+        }
+      }
+    }
+  },
+  "events": [
+    {
+      "id": "73cbc1fe-2997-49d6-87ad-b82be38c8d37",
+      "ts": "2026-06-24T08:28:44.493Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 0,
+      "type": "stage.save",
+      "target": "stage-0",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "5f358ed6-55c3-45f0-95e4-16e35fdcf240",
+      "ts": "2026-06-24T08:28:45.493Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 0,
+      "type": "stage.submission_save",
+      "target": "stage-0",
+      "payload": {
+        "stage_key": "pretest",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "c952d8cf-b27c-4be4-92ca-711219a2272a",
+      "ts": "2026-06-24T08:29:00.820Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 0,
+      "type": "stage.save",
+      "target": "stage-0",
+      "payload": {
+        "completionRate": 1,
+        "completed": true
+      }
+    },
+    {
+      "id": "ad31d7ce-6ba0-4458-853b-a8d554943812",
+      "ts": "2026-06-24T08:29:01.829Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 0,
+      "type": "stage.submission_save",
+      "target": "stage-0",
+      "payload": {
+        "stage_key": "pretest",
+        "completion_rate": 1,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "203290ac-6cae-4397-8932-5fcbca5cf31a",
+      "ts": "2026-06-24T08:29:56.095Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "agent.idle_trigger",
+      "target": "stage-1",
+      "payload": {
+        "stage": 1
+      }
+    },
+    {
+      "id": "3f92fe55-90e3-44ed-aca7-bbc592a60469",
+      "ts": "2026-06-24T08:30:48.559Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "agent.idle_trigger",
+      "target": "stage-1",
+      "payload": {
+        "stage": 1
+      }
+    },
+    {
+      "id": "4ec2eaf3-443c-47ae-bfae-381a23a61b1d",
+      "ts": "2026-06-24T08:31:12.360Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0,
+        "completed": false
+      }
+    },
+    {
+      "id": "2199a9a7-08a7-4819-82ac-bcf030d6f527",
+      "ts": "2026-06-24T08:31:13.451Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "9807140a-30e9-49c0-917e-39338393d36e",
+      "ts": "2026-06-24T08:31:14.546Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0,
+        "completed": false
+      }
+    },
+    {
+      "id": "b4c05582-b29b-4a5f-ba8a-c5e3b4f23a96",
+      "ts": "2026-06-24T08:31:15.598Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "8e790059-962a-4204-807d-3890a6f19f25",
+      "ts": "2026-06-24T08:31:17.997Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0,
+        "completed": false
+      }
+    },
+    {
+      "id": "a9bf6455-e8cd-4ddc-b7dc-969e3f107ed0",
+      "ts": "2026-06-24T08:31:19.039Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "8e795df5-d71d-4120-bf36-b9b17a1a39c8",
+      "ts": "2026-06-24T08:31:20.082Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0,
+        "completed": false
+      }
+    },
+    {
+      "id": "1399cc33-5512-4fa4-9ab5-45a3fc3d2d0c",
+      "ts": "2026-06-24T08:31:21.148Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "cdff027e-5961-42cd-9961-3a683bd0600e",
+      "ts": "2026-06-24T08:31:29.668Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0.2,
+        "completed": false
+      }
+    },
+    {
+      "id": "6ad2c3cb-8971-4d07-9c7f-5c302018fe46",
+      "ts": "2026-06-24T08:31:30.831Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0.2,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "9e8d995b-d769-4da2-8223-af4cb13e9735",
+      "ts": "2026-06-24T08:31:32.218Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0.2,
+        "completed": false
+      }
+    },
+    {
+      "id": "6f696ed1-3c7d-4dc9-bacf-5c8d5d35076f",
+      "ts": "2026-06-24T08:31:33.522Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0.2,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "50f91f78-a858-4c61-adc0-811dfe282069",
+      "ts": "2026-06-24T08:31:35.982Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0.2,
+        "completed": false
+      }
+    },
+    {
+      "id": "41bfbee4-a86c-4c07-9ae6-be3d1a060391",
+      "ts": "2026-06-24T08:31:36.988Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0.2,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "f6d663db-2b60-4a5f-bdcb-afc075d7361f",
+      "ts": "2026-06-24T08:32:09.398Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0.2,
+        "completed": false
+      }
+    },
+    {
+      "id": "eead0036-8d8e-4ccb-ac19-dd806d7b3e2a",
+      "ts": "2026-06-24T08:32:11.865Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0.2,
+        "completed": false
+      }
+    },
+    {
+      "id": "0280a74d-0927-454d-b59f-259ce2015698",
+      "ts": "2026-06-24T08:32:12.025Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0.2,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "88788115-56b7-4ae7-b701-cfbb85030b7c",
+      "ts": "2026-06-24T08:32:14.298Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0.2,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "26af8b57-1da8-4076-b411-02a645d9e1e6",
+      "ts": "2026-06-24T08:32:15.495Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0.4,
+        "completed": false
+      }
+    },
+    {
+      "id": "3ac3d98a-36e2-4ac2-9ccd-1dfaf9420c1a",
+      "ts": "2026-06-24T08:32:17.483Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0.4,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "38fe0699-d40f-4626-bf58-98dceb43ad44",
+      "ts": "2026-06-24T08:32:34.553Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0.4,
+        "completed": false
+      }
+    },
+    {
+      "id": "2e6ae33b-b2ac-4fd4-82ac-334e22d8cf3b",
+      "ts": "2026-06-24T08:32:35.663Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0.4,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "f3bb411f-482e-4802-bb14-92d734e2eb76",
+      "ts": "2026-06-24T08:32:58.157Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0.8,
+        "completed": true
+      }
+    },
+    {
+      "id": "8160ec69-25c8-4747-be04-f8452960c675",
+      "ts": "2026-06-24T08:33:00.382Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0.8,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "b1aa2cfb-24c1-48c4-9896-cc0b0cfb62d8",
+      "ts": "2026-06-24T08:33:09.588Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 2,
+      "type": "stage.save",
+      "target": "stage-2",
+      "payload": {
+        "completionRate": 0,
+        "completed": false
+      }
+    },
+    {
+      "id": "e09538dc-ce4a-4bc4-adce-597ae848ebc9",
+      "ts": "2026-06-24T08:33:10.713Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 2,
+      "type": "stage.submission_save",
+      "target": "stage-2",
+      "payload": {
+        "stage_key": "guess",
+        "completion_rate": 0,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "6a365471-8d79-4917-9cfd-06f94789f996",
+      "ts": "2026-06-24T08:33:46.195Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 2,
+      "type": "stage.save",
+      "target": "stage-2",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "1b594756-3ab2-4122-83f3-24922bb8d3e2",
+      "ts": "2026-06-24T08:33:47.608Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 2,
+      "type": "stage.submission_save",
+      "target": "stage-2",
+      "payload": {
+        "stage_key": "guess",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "05e0f6f1-969a-4467-b5c6-b2607005dbd4",
+      "ts": "2026-06-24T08:33:54.531Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 2,
+      "type": "stage.save",
+      "target": "stage-2",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "5d2e3214-325e-46dd-8520-84dc9b186fb9",
+      "ts": "2026-06-24T08:33:55.570Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 2,
+      "type": "stage.submission_save",
+      "target": "stage-2",
+      "payload": {
+        "stage_key": "guess",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "c67078b6-bf60-478b-894f-8f0d8a87c7b0",
+      "ts": "2026-06-24T08:33:58.515Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 2,
+      "type": "stage.save",
+      "target": "stage-2",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "ae1e9477-b2d0-43a2-b398-bffcd319a8f2",
+      "ts": "2026-06-24T08:33:59.525Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 2,
+      "type": "stage.submission_save",
+      "target": "stage-2",
+      "payload": {
+        "stage_key": "guess",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "7c060031-c8ce-44e1-9583-b53070d3141b",
+      "ts": "2026-06-24T08:34:49.746Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 2,
+      "type": "stage.save",
+      "target": "stage-2",
+      "payload": {
+        "completionRate": 1,
+        "completed": true
+      }
+    },
+    {
+      "id": "30b2dc46-ea30-4c67-a3a1-64268871bfff",
+      "ts": "2026-06-24T08:34:51.592Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 2,
+      "type": "stage.submission_save",
+      "target": "stage-2",
+      "payload": {
+        "stage_key": "guess",
+        "completion_rate": 1,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "7c84271c-3cad-44b7-8628-501197800895",
+      "ts": "2026-06-24T08:36:25.991Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 3,
+      "type": "stage.save",
+      "target": "stage-3",
+      "payload": {
+        "completionRate": 0.25,
+        "completed": false
+      }
+    },
+    {
+      "id": "79403443-19b0-4fb1-a96d-cac34a600b2e",
+      "ts": "2026-06-24T08:36:28.210Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 3,
+      "type": "stage.submission_save",
+      "target": "stage-3",
+      "payload": {
+        "stage_key": "sticky_exp",
+        "completion_rate": 0.25,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "04a19bfb-fa0c-4adf-a2af-18b6a5696f5a",
+      "ts": "2026-06-24T08:36:35.600Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 3,
+      "type": "stage.save",
+      "target": "stage-3",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "495a5eb8-fff2-4448-9ec7-09abcebc12db",
+      "ts": "2026-06-24T08:36:36.652Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 3,
+      "type": "stage.submission_save",
+      "target": "stage-3",
+      "payload": {
+        "stage_key": "sticky_exp",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "c404c463-e9fe-49c4-8082-094b097cb294",
+      "ts": "2026-06-24T08:36:39.627Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 3,
+      "type": "stage.save",
+      "target": "stage-3",
+      "payload": {
+        "completionRate": 0.75,
+        "completed": false
+      }
+    },
+    {
+      "id": "5f91f302-b17b-4b70-9b3e-8d49816779b4",
+      "ts": "2026-06-24T08:36:40.643Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 3,
+      "type": "stage.submission_save",
+      "target": "stage-3",
+      "payload": {
+        "stage_key": "sticky_exp",
+        "completion_rate": 0.75,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "4feecc30-f219-4f07-8386-1083d23bab5f",
+      "ts": "2026-06-24T08:37:11.183Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 3,
+      "type": "stage.save",
+      "target": "stage-3",
+      "payload": {
+        "completionRate": 0.75,
+        "completed": true
+      }
+    },
+    {
+      "id": "9b70ade2-ec80-488c-9801-901ca27ba7dc",
+      "ts": "2026-06-24T08:37:12.304Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 3,
+      "type": "stage.submission_save",
+      "target": "stage-3",
+      "payload": {
+        "stage_key": "sticky_exp",
+        "completion_rate": 0.75,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "2d0acff0-1adb-4989-9ef3-1a0cf8ace857",
+      "ts": "2026-06-24T08:37:20.284Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.2,
+        "completed": false
+      }
+    },
+    {
+      "id": "fa0302e3-8989-48e2-96e1-baa5252fa545",
+      "ts": "2026-06-24T08:37:21.337Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.2,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "187ab12f-f593-4835-a56e-e2e3a39ed35a",
+      "ts": "2026-06-24T08:37:25.086Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.2,
+        "completed": false
+      }
+    },
+    {
+      "id": "0bdd34c9-30a0-489d-b650-4bd9dce2982c",
+      "ts": "2026-06-24T08:37:26.113Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.2,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "147150cb-d508-4e57-a0ba-3f292dc4fc28",
+      "ts": "2026-06-24T08:37:50.633Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.2,
+        "completed": false
+      }
+    },
+    {
+      "id": "68cf53f9-ae25-4f39-889a-5fd71804536f",
+      "ts": "2026-06-24T08:37:51.696Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.2,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "6680b1ab-d788-401e-9ae2-121784b86b45",
+      "ts": "2026-06-24T08:37:53.753Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.2,
+        "completed": false
+      }
+    },
+    {
+      "id": "6bd2e42f-b3b3-447a-b00d-fdc3b7d55ff3",
+      "ts": "2026-06-24T08:37:54.771Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.2,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "b4bdca55-d208-4a63-ad3a-df711defe94e",
+      "ts": "2026-06-24T08:37:59.680Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.4,
+        "completed": false
+      }
+    },
+    {
+      "id": "be33c284-6ec1-470f-861d-21d19796285e",
+      "ts": "2026-06-24T08:38:00.702Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.4,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "22982627-1ea7-4b3f-beae-9e971aa4f96c",
+      "ts": "2026-06-24T08:38:11.517Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.4,
+        "completed": false
+      }
+    },
+    {
+      "id": "bf14380d-4dff-4419-9315-7339b3e79704",
+      "ts": "2026-06-24T08:38:12.570Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.4,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "fefe800a-75d2-4e31-90d3-f2e9806d9a96",
+      "ts": "2026-06-24T08:38:13.755Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.6,
+        "completed": true
+      }
+    },
+    {
+      "id": "dc0e5a10-2f04-47a7-980a-4179a82e57cc",
+      "ts": "2026-06-24T08:38:14.896Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.6,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "d108f8a1-4894-4491-b2bb-4c0c7527c56a",
+      "ts": "2026-06-24T08:38:23.048Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 5,
+      "type": "stage.save",
+      "target": "stage-5",
+      "payload": {
+        "completionRate": 0.25,
+        "completed": false
+      }
+    },
+    {
+      "id": "1166e378-d686-4524-b45e-a6db83912b58",
+      "ts": "2026-06-24T08:38:24.073Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 5,
+      "type": "stage.submission_save",
+      "target": "stage-5",
+      "payload": {
+        "stage_key": "evidence",
+        "completion_rate": 0.25,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "ff16edb7-4327-44cb-81ec-2f0e259ee5db",
+      "ts": "2026-06-24T08:38:32.453Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 5,
+      "type": "stage.save",
+      "target": "stage-5",
+      "payload": {
+        "completionRate": 0.75,
+        "completed": true
+      }
+    },
+    {
+      "id": "e095ca38-5685-4f17-bf36-edc460125037",
+      "ts": "2026-06-24T08:38:33.508Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 5,
+      "type": "stage.submission_save",
+      "target": "stage-5",
+      "payload": {
+        "stage_key": "evidence",
+        "completion_rate": 0.75,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "f35b420b-fa19-427b-abf2-69ac0c9015a0",
+      "ts": "2026-06-24T08:38:48.293Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "quiz.wrong_answer",
+      "target": "post_corn_soil",
+      "payload": {
+        "quiz_id": "post_corn",
+        "crop": "玉米",
+        "section": "crop_match",
+        "field": "soil",
+        "student_answer": "黏质土",
+        "student_value": "clay",
+        "correct_answer": "壤土",
+        "correct_value": "loam",
+        "is_correct": false
+      }
+    },
+    {
+      "id": "9ae7a652-7ab4-4178-b8db-d57758601859",
+      "ts": "2026-06-24T08:38:48.294Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "agent.auto_nudge",
+      "target": "stage-6",
+      "payload": {
+        "message": "再想一想：玉米需要保水适中、排水适中，哪种土更合适？",
+        "hint": "玉米需要：保水适中、排水适中。你可以回顾一下实验里发现的黏性和渗水性。",
+        "action": "redirect",
+        "scaffolds": [
+          "回顾实验证据",
+          "看看作物需求",
+          "想想壤土为什么更合适"
+        ]
+      }
+    },
+    {
+      "id": "de26646c-123e-489d-a581-0da4ccb4555b",
+      "ts": "2026-06-24T08:38:50.312Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 0,
+        "completed": false
+      }
+    },
+    {
+      "id": "564460d0-b5fe-49bd-8041-891e99c4bd35",
+      "ts": "2026-06-24T08:38:51.350Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 0,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "4105eeaa-1247-4cb5-8b8f-8fc856e76b28",
+      "ts": "2026-06-24T08:39:33.306Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "agent.idle_trigger",
+      "target": "stage-6",
+      "payload": {
+        "stage": 6
+      }
+    },
+    {
+      "id": "85c95c41-6dfe-4e8b-b89e-90de216fd250",
+      "ts": "2026-06-24T08:39:58.123Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": null,
+      "type": "quiz.answer",
+      "target": "match_莲藕",
+      "payload": {
+        "quizType": "posttest",
+        "questionId": "match_莲藕",
+        "answer": {
+          "crop": "莲藕",
+          "section": "crop_match",
+          "soil": "clay",
+          "sentence": "因为我发现黏质土保水多、不容易很快渗水，所以这种土适合莲藕。"
+        },
+        "isCorrect": true
+      }
+    },
+    {
+      "id": "c11e9357-e881-4e26-881b-d4f8f65912f8",
+      "ts": "2026-06-24T08:40:00.136Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 0,
+        "completed": false
+      }
+    },
+    {
+      "id": "62182012-6069-4dea-8f1c-a13f4bc8e550",
+      "ts": "2026-06-24T08:40:01.155Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 0,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "bcaf714c-9cef-4090-88d9-10fa5c6aa375",
+      "ts": "2026-06-24T08:40:01.679Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "quiz.wrong_answer",
+      "target": "post_lotus_soil",
+      "payload": {
+        "quiz_id": "post_lotus",
+        "crop": "莲藕",
+        "section": "crop_match",
+        "field": "soil",
+        "student_answer": "壤土",
+        "student_value": "loam",
+        "correct_answer": "黏质土",
+        "correct_value": "clay",
+        "is_correct": false
+      }
+    },
+    {
+      "id": "b176b5dc-6107-4eab-8e59-811d1c3ce8ca",
+      "ts": "2026-06-24T08:40:01.680Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "agent.auto_nudge",
+      "target": "stage-6",
+      "payload": {
+        "message": "再想一想：莲藕需要水分多、不容易很快渗水的土，哪种更合适？",
+        "hint": "莲藕需要：喜欢水分多、不容易很快渗水的土壤。你可以回顾一下实验里发现的黏性和渗水性。",
+        "action": "redirect",
+        "scaffolds": [
+          "回顾实验证据",
+          "看看作物需求",
+          "想想黏质土为什么更合适"
+        ]
+      }
+    },
+    {
+      "id": "7d958838-419c-482c-8c18-acdef16ea729",
+      "ts": "2026-06-24T08:40:03.690Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 0,
+        "completed": false
+      }
+    },
+    {
+      "id": "8e033e54-4021-419b-8625-b94bbdaf4264",
+      "ts": "2026-06-24T08:40:04.710Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 0,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "157cbfc9-83c2-4622-9725-c28031e18835",
+      "ts": "2026-06-24T08:40:34.685Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "quiz.wrong_answer",
+      "target": "post_watermelon_soil",
+      "payload": {
+        "quiz_id": "post_watermelon",
+        "crop": "西瓜",
+        "section": "crop_match",
+        "field": "soil",
+        "student_answer": "黏质土",
+        "student_value": "clay",
+        "correct_answer": "沙质土",
+        "correct_value": "sand",
+        "is_correct": false
+      }
+    },
+    {
+      "id": "e5f544ef-93c2-4c41-abea-195ad4c86576",
+      "ts": "2026-06-24T08:40:34.686Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "agent.auto_nudge",
+      "target": "stage-6",
+      "payload": {
+        "message": "再想一想：西瓜怕积水，哪种土排水更好？",
+        "hint": "西瓜需要：排水好、不积水。你可以回顾一下实验里发现的黏性和渗水性。",
+        "action": "redirect",
+        "scaffolds": [
+          "回顾实验证据",
+          "看看作物需求",
+          "想想沙质土为什么更合适"
+        ]
+      }
+    },
+    {
+      "id": "7d030862-449f-489e-a50a-ff081ae818f4",
+      "ts": "2026-06-24T08:40:36.035Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": null,
+      "type": "quiz.answer",
+      "target": "match_白菜",
+      "payload": {
+        "quizType": "posttest",
+        "questionId": "match_白菜",
+        "answer": {
+          "crop": "白菜",
+          "section": "crop_match",
+          "soil": "loam",
+          "sentence": "因为我发现壤土疏松、保水适中，所以这种土适合白菜。"
+        },
+        "isCorrect": true
+      }
+    },
+    {
+      "id": "f39b1e5a-ba21-4f00-b496-ac15b64ea025",
+      "ts": "2026-06-24T08:40:38.042Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 0.25,
+        "completed": false
+      }
+    },
+    {
+      "id": "82174300-ad36-4460-8005-f759d3efadcb",
+      "ts": "2026-06-24T08:40:38.330Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": null,
+      "type": "quiz.answer",
+      "target": "match_花生",
+      "payload": {
+        "quizType": "posttest",
+        "questionId": "match_花生",
+        "answer": {
+          "crop": "花生",
+          "section": "crop_match",
+          "soil": "sand",
+          "sentence": "因为我发现沙质土疏松、透气、排水好，所以这种土适合花生。"
+        },
+        "isCorrect": true
+      }
+    },
+    {
+      "id": "b320ee01-4f1b-4b1a-b7c5-cbcbcc5f2fd7",
+      "ts": "2026-06-24T08:40:39.169Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 0.25,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "ac86f48f-427a-4fc4-9dd8-cd12d1582d73",
+      "ts": "2026-06-24T08:40:42.263Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 0.75,
+        "completed": false
+      }
+    },
+    {
+      "id": "16939589-a065-4420-b5dc-1fb192410485",
+      "ts": "2026-06-24T08:40:43.321Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 0.75,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "8136ea7b-6bbe-4a12-9e50-27f7e896ccf4",
+      "ts": "2026-06-24T08:40:50.109Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 0.75,
+        "completed": true
+      }
+    },
+    {
+      "id": "4e6bc2e0-c130-4b02-8364-d12203ff357e",
+      "ts": "2026-06-24T08:40:51.158Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-9d694932-cc6f-4a1b-a1f7-46f04b2bf82b",
+      "experiment": "soil",
+      "groupName": "第1组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 0.75,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "c584f5c1-2900-4211-a01a-53a85a2711a1",
+      "ts": "2026-06-24T13:51:11.793Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 0,
+      "type": "stage.save",
+      "target": "stage-0",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "5b7a85e5-336a-4fae-b7f9-d92e188da866",
+      "ts": "2026-06-24T13:51:12.845Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 0,
+      "type": "stage.submission_save",
+      "target": "stage-0",
+      "payload": {
+        "stage_key": "pretest",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "b903749d-80e3-46db-947d-11f6409ad162",
+      "ts": "2026-06-24T13:52:15.373Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 0,
+      "type": "agent.student_question",
+      "target": "ask",
+      "payload": {
+        "question": "土壤的腐殖质是什么",
+        "on_topic": true,
+        "source": "llm"
+      }
+    },
+    {
+      "id": "3d59e358-a281-49ab-b99f-70dc51e9c328",
+      "ts": "2026-06-24T13:52:35.610Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 0,
+      "type": "agent.idle_trigger",
+      "target": "stage-0",
+      "payload": {
+        "stage": 0
+      }
+    },
+    {
+      "id": "a0f0421a-530c-449f-95a4-0e8a70f70e88",
+      "ts": "2026-06-24T13:53:01.968Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 0,
+      "type": "agent.scaffold_apply",
+      "target": "scaffold",
+      "payload": {
+        "template": "如果你不确定，可以先猜一个，后面实验会告诉你答案！"
+      }
+    },
+    {
+      "id": "e68961eb-2232-4832-9b7e-5175fcc9cf78",
+      "ts": "2026-06-24T13:53:05.301Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 0,
+      "type": "agent.scaffold_apply",
+      "target": "scaffold",
+      "payload": {
+        "template": "这些问题没有对错，想想你的经历就好"
+      }
+    },
+    {
+      "id": "4ce2024c-ee70-46a6-9cda-67ef6d2bde7e",
+      "ts": "2026-06-24T13:53:29.094Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 0,
+      "type": "agent.scaffold_apply",
+      "target": "scaffold",
+      "payload": {
+        "template": "公平实验要保持条件一样"
+      }
+    },
+    {
+      "id": "8fb2bf6e-1ef4-4444-953c-ad4081101793",
+      "ts": "2026-06-24T13:53:36.644Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 0,
+      "type": "stage.save",
+      "target": "stage-0",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "ca9ec64c-f37b-4d9f-99f1-50d3f3d5feca",
+      "ts": "2026-06-24T13:53:38.154Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 0,
+      "type": "stage.submission_save",
+      "target": "stage-0",
+      "payload": {
+        "stage_key": "pretest",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "affa9976-a9b9-4046-ae46-996da19f3b64",
+      "ts": "2026-06-24T13:53:42.614Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 0,
+      "type": "stage.save",
+      "target": "stage-0",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "897f5622-b7ba-422c-9a18-545043fe8463",
+      "ts": "2026-06-24T13:53:43.622Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 0,
+      "type": "stage.submission_save",
+      "target": "stage-0",
+      "payload": {
+        "stage_key": "pretest",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "2d992161-e197-4c52-8f94-d8390b58547b",
+      "ts": "2026-06-24T13:53:51.030Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 0,
+      "type": "stage.save",
+      "target": "stage-0",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "5ab4b859-5288-48e7-a614-2c5bfd0aeb4d",
+      "ts": "2026-06-24T13:53:52.076Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 0,
+      "type": "stage.submission_save",
+      "target": "stage-0",
+      "payload": {
+        "stage_key": "pretest",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "0b95b73d-e7a1-479b-89ab-3e1cedb57659",
+      "ts": "2026-06-24T13:53:58.652Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 0,
+      "type": "stage.save",
+      "target": "stage-0",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "3a733a76-7e8a-41ee-950d-6b871f1b44ac",
+      "ts": "2026-06-24T13:53:59.694Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 0,
+      "type": "stage.submission_save",
+      "target": "stage-0",
+      "payload": {
+        "stage_key": "pretest",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "90524b12-e660-4948-a156-edb6177501f0",
+      "ts": "2026-06-24T13:54:03.781Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 0,
+      "type": "stage.save",
+      "target": "stage-0",
+      "payload": {
+        "completionRate": 1,
+        "completed": true
+      }
+    },
+    {
+      "id": "d883566e-6a9e-4a07-ae69-51aed97196fc",
+      "ts": "2026-06-24T13:54:04.826Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 0,
+      "type": "stage.submission_save",
+      "target": "stage-0",
+      "payload": {
+        "stage_key": "pretest",
+        "completion_rate": 1,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "b5947ab3-074c-41f2-bc67-174be8e51646",
+      "ts": "2026-06-24T13:54:40.787Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "agent.student_question",
+      "target": "ask",
+      "payload": {
+        "question": "土壤的观察要注意什么",
+        "on_topic": true,
+        "source": "llm"
+      }
+    },
+    {
+      "id": "3917f2d5-fb57-40e8-b1c4-c2739a9f890c",
+      "ts": "2026-06-24T13:55:10.117Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "agent.student_question",
+      "target": "ask",
+      "payload": {
+        "question": "观察会有什么不同，请给我表格",
+        "on_topic": true,
+        "source": "llm"
+      }
+    },
+    {
+      "id": "a889f369-b4e8-4672-b4f0-e40f4d44ff04",
+      "ts": "2026-06-24T13:55:12.315Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "agent.idle_trigger",
+      "target": "stage-1",
+      "payload": {
+        "stage": 1
+      }
+    },
+    {
+      "id": "57881a12-6285-41ae-b403-ad48e9d17d39",
+      "ts": "2026-06-24T13:55:20.068Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "agent.scaffold_apply",
+      "target": "scaffold",
+      "payload": {
+        "template": "我观察的土壤编号是__，它的颜色是__，摸起来感觉__。"
+      }
+    },
+    {
+      "id": "7a5edea5-6246-496b-a872-5e5b6f330b2d",
+      "ts": "2026-06-24T13:55:27.143Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0.2,
+        "completed": false
+      }
+    },
+    {
+      "id": "1f7fb49e-85f3-4b79-9e3e-1d30cdce334b",
+      "ts": "2026-06-24T13:55:28.198Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0.2,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "5c5c26c6-1e86-4be5-ac92-fb4de457a172",
+      "ts": "2026-06-24T13:55:30.345Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0.2,
+        "completed": false
+      }
+    },
+    {
+      "id": "3734e537-a339-49d6-90ed-f8c1d1e704bc",
+      "ts": "2026-06-24T13:55:31.569Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0.2,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "bbc89d4d-6c95-4bac-814d-3a3fbe284b4a",
+      "ts": "2026-06-24T13:55:49.389Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0.8,
+        "completed": false
+      }
+    },
+    {
+      "id": "6ba6cb88-50d5-4df7-a8a7-f2a783fa1dd0",
+      "ts": "2026-06-24T13:55:50.444Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0.8,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "7c794b24-bf32-4403-b154-b6428e6ca4f4",
+      "ts": "2026-06-24T13:56:02.665Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0.8,
+        "completed": false
+      }
+    },
+    {
+      "id": "a7d6c65a-c9dd-4dc3-925f-7022db9e3935",
+      "ts": "2026-06-24T13:56:03.781Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0.8,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "c5d390ec-afab-4be2-b254-4ae57463065b",
+      "ts": "2026-06-24T13:56:07.260Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0.8,
+        "completed": false
+      }
+    },
+    {
+      "id": "99340346-4f00-44eb-bdcb-e3a784f7d893",
+      "ts": "2026-06-24T13:56:08.377Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0.8,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "d8b216e4-dd7a-4327-8d45-1a6d38abc351",
+      "ts": "2026-06-24T13:56:13.850Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "a6475fd0-2387-4d41-9cec-a3dc3dd9e0bd",
+      "ts": "2026-06-24T13:56:14.873Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "9b9ccb07-4f76-4041-ab27-9e3e4e2bdba3",
+      "ts": "2026-06-24T13:56:32.004Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "e10a123b-6638-4fec-8088-ac4f1a744c91",
+      "ts": "2026-06-24T13:56:33.161Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "85806f15-8459-45c2-941f-da02ee1d7e71",
+      "ts": "2026-06-24T13:56:40.622Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "9f46984a-ff67-46e4-87a4-c6ff9a1137f3",
+      "ts": "2026-06-24T13:56:41.971Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "26d84bd6-0285-452b-9717-ea6af7775cc4",
+      "ts": "2026-06-24T13:56:42.921Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "agent.scaffold_apply",
+      "target": "scaffold",
+      "payload": {
+        "template": "怎样判断粗糙还是细腻？"
+      }
+    },
+    {
+      "id": "d35b3d13-740b-4ae1-9326-6452bef231f6",
+      "ts": "2026-06-24T13:56:46.605Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "agent.scaffold_apply",
+      "target": "scaffold",
+      "payload": {
+        "template": "怎样观察土壤颜色？"
+      }
+    },
+    {
+      "id": "7fcb2173-c369-4f03-8708-b96f7508e90f",
+      "ts": "2026-06-24T13:57:02.470Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "agent.student_question",
+      "target": "ask",
+      "payload": {
+        "question": "怎么观察土壤的颜色",
+        "on_topic": true,
+        "source": "llm"
+      }
+    },
+    {
+      "id": "c0e02a7f-514d-4abc-98f8-de7dc910f9b4",
+      "ts": "2026-06-24T13:57:17.386Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "agent.student_question",
+      "target": "ask",
+      "payload": {
+        "question": "是不是块大就是粗糙",
+        "on_topic": true,
+        "source": "llm"
+      }
+    },
+    {
+      "id": "94a27534-8ef7-4d47-a367-eb31407cb35e",
+      "ts": "2026-06-24T13:57:25.701Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 1,
+        "completed": true
+      }
+    },
+    {
+      "id": "427d1025-1bb6-47ab-baf9-c30dd310d90b",
+      "ts": "2026-06-24T13:57:26.758Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 1,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "2f3960d0-46d4-4632-ba69-98508ea2db00",
+      "ts": "2026-06-24T13:57:37.554Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.save",
+      "target": "stage-2",
+      "payload": {
+        "completionRate": 0,
+        "completed": false
+      }
+    },
+    {
+      "id": "f5609d66-52cb-4adb-bfb7-160df78616a4",
+      "ts": "2026-06-24T13:57:38.573Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.submission_save",
+      "target": "stage-2",
+      "payload": {
+        "stage_key": "guess",
+        "completion_rate": 0,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "e5854b8c-fa1d-4f43-a719-0c49b3e4b7d1",
+      "ts": "2026-06-24T13:57:57.057Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.save",
+      "target": "stage-2",
+      "payload": {
+        "completionRate": 0.6666666666666666,
+        "completed": false
+      }
+    },
+    {
+      "id": "a65697e9-55f9-4529-b2d8-8f526621afba",
+      "ts": "2026-06-24T13:57:58.107Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.submission_save",
+      "target": "stage-2",
+      "payload": {
+        "stage_key": "guess",
+        "completion_rate": 0.6666666666666666,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "a338c75e-b039-4a43-af46-2ceca45b656c",
+      "ts": "2026-06-24T14:00:05.418Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.save",
+      "target": "stage-2",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "df7fd0e0-4521-4d6e-a3e8-02511b52228b",
+      "ts": "2026-06-24T14:00:07.567Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.save",
+      "target": "stage-2",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "cbdb3503-b9cb-477f-9df7-6795be572d4a",
+      "ts": "2026-06-24T14:00:07.914Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.submission_save",
+      "target": "stage-2",
+      "payload": {
+        "stage_key": "guess",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "8b66aad7-1ff1-4a50-b1a9-5f23e1be340f",
+      "ts": "2026-06-24T14:00:09.425Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.submission_save",
+      "target": "stage-2",
+      "payload": {
+        "stage_key": "guess",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "6b3c4aa9-2ce7-4297-a0fd-16148cfe4239",
+      "ts": "2026-06-24T14:01:39.053Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.save",
+      "target": "stage-2",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "7f8c7228-84a0-462b-8436-1bfd79fbc21b",
+      "ts": "2026-06-24T14:01:42.616Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.save",
+      "target": "stage-2",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "58699226-dea5-46d0-bfd7-2bf6a1db9b32",
+      "ts": "2026-06-24T14:01:42.734Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.submission_save",
+      "target": "stage-2",
+      "payload": {
+        "stage_key": "guess",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "a0763c61-fc9a-4cd6-8006-71fd9435b873",
+      "ts": "2026-06-24T14:01:44.495Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.submission_save",
+      "target": "stage-2",
+      "payload": {
+        "stage_key": "guess",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "47c2f6ce-7869-4a84-8e76-331f2af95006",
+      "ts": "2026-06-24T14:01:45.989Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.save",
+      "target": "stage-2",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "8ef80ddd-d0e9-4332-b3d2-510c7bcf4250",
+      "ts": "2026-06-24T14:01:47.240Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.submission_save",
+      "target": "stage-2",
+      "payload": {
+        "stage_key": "guess",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "e29ab3f4-351b-4bc3-88fa-b84d9683c113",
+      "ts": "2026-06-24T14:01:52.324Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.save",
+      "target": "stage-2",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "2b139a0a-6b73-4222-83ef-ab8a4d350fbd",
+      "ts": "2026-06-24T14:01:53.340Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.submission_save",
+      "target": "stage-2",
+      "payload": {
+        "stage_key": "guess",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "0076c276-cf80-4aff-b5ad-0bbf42f903d0",
+      "ts": "2026-06-24T14:01:58.985Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.save",
+      "target": "stage-2",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "18492582-5153-4612-a1a0-8aa835bd2977",
+      "ts": "2026-06-24T14:02:00.006Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.submission_save",
+      "target": "stage-2",
+      "payload": {
+        "stage_key": "guess",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "dee66272-9aed-4d70-ab49-47885f86a8e3",
+      "ts": "2026-06-24T14:02:00.963Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.save",
+      "target": "stage-2",
+      "payload": {
+        "completionRate": 1,
+        "completed": true
+      }
+    },
+    {
+      "id": "a088b403-3dc9-4159-88b9-edac9a16ce06",
+      "ts": "2026-06-24T14:02:02.245Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 2,
+      "type": "stage.submission_save",
+      "target": "stage-2",
+      "payload": {
+        "stage_key": "guess",
+        "completion_rate": 1,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "be9073b5-602b-4743-9c1e-5d7896baa9c1",
+      "ts": "2026-06-24T14:02:50.370Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "agent.idle_trigger",
+      "target": "stage-3",
+      "payload": {
+        "stage": 3
+      }
+    },
+    {
+      "id": "773493fa-42be-4559-8ca0-e099ed47fed7",
+      "ts": "2026-06-24T14:03:35.664Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "agent.scaffold_apply",
+      "target": "scaffold",
+      "payload": {
+        "template": "我检查了用水量、土团大小、按压的力度，它们都相同。"
+      }
+    },
+    {
+      "id": "5b6bd890-ec55-4990-b869-8ef84a2a0303",
+      "ts": "2026-06-24T14:03:43.080Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "agent.scaffold_apply",
+      "target": "scaffold",
+      "payload": {
+        "template": "先检查公平条件"
+      }
+    },
+    {
+      "id": "715a0222-9677-4b65-a25d-6ccfcfbcc831",
+      "ts": "2026-06-24T14:03:46.379Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "agent.scaffold_apply",
+      "target": "scaffold",
+      "payload": {
+        "template": "帮我写发现"
+      }
+    },
+    {
+      "id": "97a20bac-ef8e-44d2-9b4a-fdd38f6ec842",
+      "ts": "2026-06-24T14:03:48.382Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.save",
+      "target": "stage-3",
+      "payload": {
+        "completionRate": 0.25,
+        "completed": false
+      }
+    },
+    {
+      "id": "918b1472-e8ee-4524-a1fc-2f51309e59dd",
+      "ts": "2026-06-24T14:03:49.522Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.submission_save",
+      "target": "stage-3",
+      "payload": {
+        "stage_key": "sticky_exp",
+        "completion_rate": 0.25,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "43fc74e2-9cec-4e97-8bdb-8caae9ad8369",
+      "ts": "2026-06-24T14:04:04.991Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "agent.student_question",
+      "target": "ask",
+      "payload": {
+        "question": "怎么记录实验才公平",
+        "on_topic": true,
+        "source": "llm"
+      }
+    },
+    {
+      "id": "faa67236-de71-45d0-8b56-7ad8809b01aa",
+      "ts": "2026-06-24T14:04:30.240Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "agent.student_question",
+      "target": "ask",
+      "payload": {
+        "question": "倒入水的人要不要同一个人呢？",
+        "on_topic": true,
+        "source": "llm"
+      }
+    },
+    {
+      "id": "cc467777-aa87-4379-bf45-7e5ddf238a96",
+      "ts": "2026-06-24T14:04:33.238Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "agent.idle_trigger",
+      "target": "stage-3",
+      "payload": {
+        "stage": 3
+      }
+    },
+    {
+      "id": "85c1257c-6a6d-47b5-910d-fb71d99cc1af",
+      "ts": "2026-06-24T14:04:44.128Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.save",
+      "target": "stage-3",
+      "payload": {
+        "completionRate": 0.25,
+        "completed": false
+      }
+    },
+    {
+      "id": "e86071fd-91af-4d3a-a6da-1659ee187db7",
+      "ts": "2026-06-24T14:04:45.178Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.submission_save",
+      "target": "stage-3",
+      "payload": {
+        "stage_key": "sticky_exp",
+        "completion_rate": 0.25,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "742c3d9a-cdde-4c23-8eab-42f1e6ab2be1",
+      "ts": "2026-06-24T14:04:49.057Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.save",
+      "target": "stage-3",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "a3c32099-2481-4576-b514-e200eb41b549",
+      "ts": "2026-06-24T14:04:50.105Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.submission_save",
+      "target": "stage-3",
+      "payload": {
+        "stage_key": "sticky_exp",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "892a4486-bd18-430f-9e9e-1f9f8770a8f3",
+      "ts": "2026-06-24T14:04:51.565Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.save",
+      "target": "stage-3",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "8898d992-1083-4a65-9b45-b138fd37bea1",
+      "ts": "2026-06-24T14:04:52.768Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.submission_save",
+      "target": "stage-3",
+      "payload": {
+        "stage_key": "sticky_exp",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "8833fde2-97aa-4195-850d-23dd538be682",
+      "ts": "2026-06-24T14:04:55.012Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.save",
+      "target": "stage-3",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "3fa0c764-613a-439a-87a7-973e2fd4d14a",
+      "ts": "2026-06-24T14:04:57.443Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.submission_save",
+      "target": "stage-3",
+      "payload": {
+        "stage_key": "sticky_exp",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "c836ffa5-dd22-44d0-9eeb-d6e4a13b0e90",
+      "ts": "2026-06-24T14:05:02.302Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.save",
+      "target": "stage-3",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "72d57c0c-86ed-40eb-a192-6105e3ccabf6",
+      "ts": "2026-06-24T14:05:03.338Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.submission_save",
+      "target": "stage-3",
+      "payload": {
+        "stage_key": "sticky_exp",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "42dd4b25-33fa-41af-b3b7-d44aa84e0600",
+      "ts": "2026-06-24T14:05:06.505Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.save",
+      "target": "stage-3",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "f2e112a7-5531-473e-bda1-c134ee47bea2",
+      "ts": "2026-06-24T14:05:07.826Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.submission_save",
+      "target": "stage-3",
+      "payload": {
+        "stage_key": "sticky_exp",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "4868d0b2-10de-43ef-87a3-7a5229469266",
+      "ts": "2026-06-24T14:05:17.253Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.save",
+      "target": "stage-3",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "69cbd9ef-5bef-48c2-ba14-068cd653a59e",
+      "ts": "2026-06-24T14:05:18.398Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.submission_save",
+      "target": "stage-3",
+      "payload": {
+        "stage_key": "sticky_exp",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "1532d9f9-02fa-4ce2-988f-a9b5b2943e32",
+      "ts": "2026-06-24T14:05:26.830Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.save",
+      "target": "stage-3",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "b085da1e-db59-422d-9eb8-c8899c01bedf",
+      "ts": "2026-06-24T14:05:26.832Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.save",
+      "target": "stage-3",
+      "payload": {
+        "completionRate": 1,
+        "completed": true
+      }
+    },
+    {
+      "id": "2e3a4f71-3ed6-49b8-b87d-4e7d692717ee",
+      "ts": "2026-06-24T14:05:28.189Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.submission_save",
+      "target": "stage-3",
+      "payload": {
+        "stage_key": "sticky_exp",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "3c451f79-2972-4800-8b00-47ff2f700fa0",
+      "ts": "2026-06-24T14:05:28.669Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 3,
+      "type": "stage.submission_save",
+      "target": "stage-3",
+      "payload": {
+        "stage_key": "sticky_exp",
+        "completion_rate": 1,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "da3144d0-3576-48a0-a43b-1ca68f8416bb",
+      "ts": "2026-06-24T14:05:54.960Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.2,
+        "completed": false
+      }
+    },
+    {
+      "id": "76a6e604-5836-48e2-ac3a-b28db978dd49",
+      "ts": "2026-06-24T14:05:56.365Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.2,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "959bba35-3633-41a4-8a46-b3ecd720182b",
+      "ts": "2026-06-24T14:06:07.930Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.2,
+        "completed": false
+      }
+    },
+    {
+      "id": "38a669d1-cc84-405f-aaf2-0d07f9f59d54",
+      "ts": "2026-06-24T14:06:08.993Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.2,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "c227c305-a68d-4a32-91bf-81d28bddccb6",
+      "ts": "2026-06-24T14:06:09.262Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "agent.scaffold_apply",
+      "target": "scaffold",
+      "payload": {
+        "template": "教我怎么做"
+      }
+    },
+    {
+      "id": "2e91c488-95fe-4cfb-bd6e-bd39b30c8388",
+      "ts": "2026-06-24T14:06:13.085Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "agent.scaffold_apply",
+      "target": "scaffold",
+      "payload": {
+        "template": "检查公平性"
+      }
+    },
+    {
+      "id": "64e622d3-3530-4954-94a0-cf70983ec2cb",
+      "ts": "2026-06-24T14:06:20.895Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.4,
+        "completed": false
+      }
+    },
+    {
+      "id": "52ee6fc9-7d9d-4da9-9c7e-23d0466f1ede",
+      "ts": "2026-06-24T14:06:21.951Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.4,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "a3e9cc52-2f29-4d0a-a760-cf08eef384a7",
+      "ts": "2026-06-24T14:06:30.665Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.6,
+        "completed": false
+      }
+    },
+    {
+      "id": "8fdaf9b1-3d13-46c5-a9ce-616bcfae33a5",
+      "ts": "2026-06-24T14:06:31.733Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.6,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "ea74ed13-4a63-42cf-ae37-1be09795bfe4",
+      "ts": "2026-06-24T14:06:34.323Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.6,
+        "completed": false
+      }
+    },
+    {
+      "id": "53d05de4-1f44-471a-a58e-7a9eff8c21c8",
+      "ts": "2026-06-24T14:06:35.623Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.6,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "e2a2492e-d0e5-4ba6-9754-eb239f722c36",
+      "ts": "2026-06-24T14:06:40.147Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.8,
+        "completed": false
+      }
+    },
+    {
+      "id": "86f14b14-1350-4c3e-8c49-332e8383cf8b",
+      "ts": "2026-06-24T14:06:41.187Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.8,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "c0ccbf78-3425-4c13-b087-f144c28d0b14",
+      "ts": "2026-06-24T14:06:55.124Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "agent.student_question",
+      "target": "ask",
+      "payload": {
+        "question": "证据怎么写",
+        "on_topic": true,
+        "source": "llm"
+      }
+    },
+    {
+      "id": "9100fd59-b2e9-4a80-8143-e5f1bb060e16",
+      "ts": "2026-06-24T14:07:07.267Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "2f7e1956-3e81-4ad7-96a1-1fba234dca6d",
+      "ts": "2026-06-24T14:07:08.399Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "42ce4914-5916-4919-84f0-f902d470d35d",
+      "ts": "2026-06-24T14:07:16.905Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "60ac577d-4d2e-4b68-9697-850dd834e714",
+      "ts": "2026-06-24T14:07:17.059Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 1,
+        "completed": true
+      }
+    },
+    {
+      "id": "2d641ddf-2206-4de3-a918-2084592edad2",
+      "ts": "2026-06-24T14:07:18.131Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "19936f2c-0c36-4304-8e16-e7337b414955",
+      "ts": "2026-06-24T14:07:18.796Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 1,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "386d8175-0dc1-4805-af5a-d0757b63dfab",
+      "ts": "2026-06-24T14:08:06.805Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "agent.idle_trigger",
+      "target": "stage-5",
+      "payload": {
+        "stage": 5
+      }
+    },
+    {
+      "id": "986e70da-958a-41c5-ad5a-97bc91f1d1b1",
+      "ts": "2026-06-24T14:08:14.615Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "agent.scaffold_apply",
+      "target": "scaffold",
+      "payload": {
+        "template": "我选择的土壤是______。我看到：它加水后______，用手捏能______。"
+      }
+    },
+    {
+      "id": "f6840c0c-2385-4610-8786-fecc6df9b7e5",
+      "ts": "2026-06-24T14:08:16.631Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.save",
+      "target": "stage-5",
+      "payload": {
+        "completionRate": 0.25,
+        "completed": false
+      }
+    },
+    {
+      "id": "e5746e79-bd61-4955-98f9-4fd477570648",
+      "ts": "2026-06-24T14:08:17.614Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.submission_save",
+      "target": "stage-5",
+      "payload": {
+        "stage_key": "evidence",
+        "completion_rate": 0.25,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "2da87514-ab25-4e1b-9107-cf0ab6f07d0f",
+      "ts": "2026-06-24T14:09:01.156Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "agent.idle_trigger",
+      "target": "stage-5",
+      "payload": {
+        "stage": 5
+      }
+    },
+    {
+      "id": "0e46ab3e-a1d0-4e83-9718-8f9b85ed4247",
+      "ts": "2026-06-24T14:09:42.350Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.save",
+      "target": "stage-5",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "9995db52-0b1b-4841-9410-8b5585398009",
+      "ts": "2026-06-24T14:09:43.416Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.submission_save",
+      "target": "stage-5",
+      "payload": {
+        "stage_key": "evidence",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "3a3d7412-2194-4bbb-a67d-1157cf918f43",
+      "ts": "2026-06-24T14:09:47.944Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.save",
+      "target": "stage-5",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "675874f9-90bc-4c04-91cd-0e161c9332c5",
+      "ts": "2026-06-24T14:09:49.745Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.submission_save",
+      "target": "stage-5",
+      "payload": {
+        "stage_key": "evidence",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "00e7a19c-6c3b-4a38-9160-0c537d8a216c",
+      "ts": "2026-06-24T14:09:55.005Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.save",
+      "target": "stage-5",
+      "payload": {
+        "completionRate": 0.75,
+        "completed": false
+      }
+    },
+    {
+      "id": "ae4bc2c2-d84a-4883-ac96-e6f6dc3fc2c1",
+      "ts": "2026-06-24T14:09:56.486Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.submission_save",
+      "target": "stage-5",
+      "payload": {
+        "stage_key": "evidence",
+        "completion_rate": 0.75,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "a2d65c15-1bb9-4411-96d6-0b45957799ac",
+      "ts": "2026-06-24T14:10:00.795Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.save",
+      "target": "stage-5",
+      "payload": {
+        "completionRate": 0.75,
+        "completed": false
+      }
+    },
+    {
+      "id": "fb578e8d-611c-4443-8972-98fd9e60cba2",
+      "ts": "2026-06-24T14:10:02.054Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.submission_save",
+      "target": "stage-5",
+      "payload": {
+        "stage_key": "evidence",
+        "completion_rate": 0.75,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "bcd2ca09-4f7b-44f0-9371-ec2efd9eac55",
+      "ts": "2026-06-24T14:10:02.482Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "agent.scaffold_apply",
+      "target": "scaffold",
+      "payload": {
+        "template": "帮我写解释"
+      }
+    },
+    {
+      "id": "5483474c-ca0f-4343-b958-c5ffc06ed3c2",
+      "ts": "2026-06-24T14:10:04.488Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.save",
+      "target": "stage-5",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "b3f9c633-a22b-433d-9ee8-ee0ec9c6cace",
+      "ts": "2026-06-24T14:10:05.469Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.submission_save",
+      "target": "stage-5",
+      "payload": {
+        "stage_key": "evidence",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "0c78a0a7-c8f4-40bc-a6d4-0810d8c72da4",
+      "ts": "2026-06-24T14:10:22.513Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "agent.student_question",
+      "target": "ask",
+      "payload": {
+        "question": "我的解释有没有模板",
+        "on_topic": true,
+        "source": "llm"
+      }
+    },
+    {
+      "id": "d94c027a-13ab-4273-a8e8-ca786b178609",
+      "ts": "2026-06-24T14:10:56.276Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.save",
+      "target": "stage-5",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "6f56a708-3857-4e71-b404-9868177a9854",
+      "ts": "2026-06-24T14:10:57.343Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.submission_save",
+      "target": "stage-5",
+      "payload": {
+        "stage_key": "evidence",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "5dc4bd14-7396-4f09-b194-dc32d6b3a07a",
+      "ts": "2026-06-24T14:11:36.668Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.save",
+      "target": "stage-5",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "21315984-fdf5-4bdf-b145-5326720ee77f",
+      "ts": "2026-06-24T14:11:37.940Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.submission_save",
+      "target": "stage-5",
+      "payload": {
+        "stage_key": "evidence",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "970f7729-298c-4182-ab5f-3447b1677151",
+      "ts": "2026-06-24T14:11:41.198Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.save",
+      "target": "stage-5",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "1be97ec2-8b70-4c2e-be25-910a6c21cd5e",
+      "ts": "2026-06-24T14:11:42.893Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.save",
+      "target": "stage-5",
+      "payload": {
+        "completionRate": 1,
+        "completed": true
+      }
+    },
+    {
+      "id": "e180ac04-92d2-4547-8f9d-a7a2eed16afb",
+      "ts": "2026-06-24T14:11:43.030Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.submission_save",
+      "target": "stage-5",
+      "payload": {
+        "stage_key": "evidence",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "d28d9b44-05d4-49d9-a809-b591ad4505c2",
+      "ts": "2026-06-24T14:11:45.315Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 5,
+      "type": "stage.submission_save",
+      "target": "stage-5",
+      "payload": {
+        "stage_key": "evidence",
+        "completion_rate": 1,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "eb0f0cb0-a468-42dc-bcfc-3355270dc62f",
+      "ts": "2026-06-24T14:11:59.356Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 0,
+        "completed": false
+      }
+    },
+    {
+      "id": "5a4f9d22-4516-4443-bfe0-aa9f230329e1",
+      "ts": "2026-06-24T14:12:01.045Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 0,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "d47ab264-41fb-4f92-8d08-d3526c714f48",
+      "ts": "2026-06-24T14:12:04.996Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": null,
+      "type": "quiz.answer",
+      "target": "match_玉米",
+      "payload": {
+        "quizType": "posttest",
+        "questionId": "match_玉米",
+        "answer": {
+          "crop": "玉米",
+          "section": "crop_match",
+          "soil": "loam",
+          "sentence": "因为我发现壤土保水适中、排水适中，所以这种土适合玉米。"
+        },
+        "isCorrect": true
+      }
+    },
+    {
+      "id": "f72a2d02-52ef-4aab-b3f2-0abf1b2e9eac",
+      "ts": "2026-06-24T14:12:07.002Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 0,
+        "completed": false
+      }
+    },
+    {
+      "id": "26812d1b-7909-4666-b531-21938f0d53cb",
+      "ts": "2026-06-24T14:12:08.027Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 0,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "3b5a3bd3-5759-4ccb-a740-b9596ebcd89e",
+      "ts": "2026-06-24T14:12:10.961Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "quiz.wrong_answer",
+      "target": "post_lotus_soil",
+      "payload": {
+        "quiz_id": "post_lotus",
+        "crop": "莲藕",
+        "section": "crop_match",
+        "field": "soil",
+        "student_answer": "壤土",
+        "student_value": "loam",
+        "correct_answer": "黏质土",
+        "correct_value": "clay",
+        "is_correct": false
+      }
+    },
+    {
+      "id": "9f4526ac-1760-4e8a-b85d-739a22892c6f",
+      "ts": "2026-06-24T14:12:10.962Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "agent.auto_nudge",
+      "target": "stage-6",
+      "payload": {
+        "message": "再想一想：莲藕需要水分多、不容易很快渗水的土，哪种更合适？",
+        "hint": "莲藕需要：喜欢水分多、不容易很快渗水的土壤。你可以回顾一下实验里发现的黏性和渗水性。",
+        "action": "redirect",
+        "scaffolds": [
+          "回顾实验证据",
+          "看看作物需求",
+          "想想黏质土为什么更合适"
+        ]
+      }
+    },
+    {
+      "id": "b813543c-2333-426f-a55f-67115ea43915",
+      "ts": "2026-06-24T14:12:12.978Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 0,
+        "completed": false
+      }
+    },
+    {
+      "id": "9efe5f47-a816-4d5b-9cbd-2402309d5050",
+      "ts": "2026-06-24T14:12:14.011Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 0,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "45c3c408-8fd1-4643-be15-efdfc7e4e528",
+      "ts": "2026-06-24T14:12:19.114Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": null,
+      "type": "quiz.answer",
+      "target": "match_莲藕",
+      "payload": {
+        "quizType": "posttest",
+        "questionId": "match_莲藕",
+        "answer": {
+          "crop": "莲藕",
+          "section": "crop_match",
+          "soil": "clay",
+          "sentence": "因为我发现黏质土保水多、不容易很快渗水，所以这种土适合莲藕。"
+        },
+        "isCorrect": true
+      }
+    },
+    {
+      "id": "4e91df43-0bfb-4526-bbb0-00f7da40ffc5",
+      "ts": "2026-06-24T14:12:21.126Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 0,
+        "completed": false
+      }
+    },
+    {
+      "id": "11a58e3f-c81d-4e99-81ed-8cb4ab6600c5",
+      "ts": "2026-06-24T14:12:22.558Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 0,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "b07e02c6-dad1-4c0b-ac8f-60f383b07bc1",
+      "ts": "2026-06-24T14:12:24.544Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": null,
+      "type": "quiz.answer",
+      "target": "match_红薯",
+      "payload": {
+        "quizType": "posttest",
+        "questionId": "match_红薯",
+        "answer": {
+          "crop": "红薯",
+          "section": "crop_match",
+          "soil": "sand",
+          "sentence": "因为我发现沙质土疏松、排水好，所以这种土适合红薯。"
+        },
+        "isCorrect": true
+      }
+    },
+    {
+      "id": "f234574a-8dbc-4557-ba64-7996bf391c7e",
+      "ts": "2026-06-24T14:12:26.547Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "981f8ac5-5239-4f8f-8ffc-003fee20c5b5",
+      "ts": "2026-06-24T14:12:27.584Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "e14f7ef3-23e5-4ba6-9fb2-a77a44e1235c",
+      "ts": "2026-06-24T14:12:28.715Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": null,
+      "type": "quiz.answer",
+      "target": "match_西瓜",
+      "payload": {
+        "quizType": "posttest",
+        "questionId": "match_西瓜",
+        "answer": {
+          "crop": "西瓜",
+          "section": "crop_match",
+          "soil": "sand",
+          "sentence": "因为我发现沙质土排水好、不积水，所以这种土适合西瓜。"
+        },
+        "isCorrect": true
+      }
+    },
+    {
+      "id": "d0c12f0f-a73c-4394-a849-ddf69a883f39",
+      "ts": "2026-06-24T14:12:30.066Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "quiz.wrong_answer",
+      "target": "post_cabbage_soil",
+      "payload": {
+        "quiz_id": "post_cabbage",
+        "crop": "白菜",
+        "section": "crop_match",
+        "field": "soil",
+        "student_answer": "沙质土",
+        "student_value": "sand",
+        "correct_answer": "壤土",
+        "correct_value": "loam",
+        "is_correct": false
+      }
+    },
+    {
+      "id": "e5332506-0419-4b91-b0af-ad06d42ed3f0",
+      "ts": "2026-06-24T14:12:30.067Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "agent.auto_nudge",
+      "target": "stage-6",
+      "payload": {
+        "message": "再想一想：白菜需要疏松又保水适中的土，哪种更合适？",
+        "hint": "白菜需要：疏松、保水适中。你可以回顾一下实验里发现的黏性和渗水性。",
+        "action": "redirect",
+        "scaffolds": [
+          "回顾实验证据",
+          "看看作物需求",
+          "想想壤土为什么更合适"
+        ]
+      }
+    },
+    {
+      "id": "bc22a54f-11c2-4721-aaa7-6d66d6d9a4f1",
+      "ts": "2026-06-24T14:12:32.073Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "ac14f2a6-f926-43b5-94a3-084743cabc58",
+      "ts": "2026-06-24T14:12:33.105Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "a0592a60-6225-4194-a92d-0c05c9596380",
+      "ts": "2026-06-24T14:12:34.901Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": null,
+      "type": "quiz.answer",
+      "target": "match_白菜",
+      "payload": {
+        "quizType": "posttest",
+        "questionId": "match_白菜",
+        "answer": {
+          "crop": "白菜",
+          "section": "crop_match",
+          "soil": "loam",
+          "sentence": "因为我发现壤土疏松、保水适中，所以这种土适合白菜。"
+        },
+        "isCorrect": true
+      }
+    },
+    {
+      "id": "bb88a5cc-44df-45f6-bd14-b64331bad68d",
+      "ts": "2026-06-24T14:12:36.908Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "8ccbe0e0-af16-41e4-82c7-404968c26841",
+      "ts": "2026-06-24T14:12:37.643Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "quiz.wrong_answer",
+      "target": "post_cabbage_soil",
+      "payload": {
+        "quiz_id": "post_cabbage",
+        "crop": "白菜",
+        "section": "crop_match",
+        "field": "soil",
+        "student_answer": "黏质土",
+        "student_value": "clay",
+        "correct_answer": "壤土",
+        "correct_value": "loam",
+        "is_correct": false
+      }
+    },
+    {
+      "id": "aa1b85e0-4c1f-4fdc-a1e5-f630407e25fc",
+      "ts": "2026-06-24T14:12:37.644Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "agent.auto_nudge",
+      "target": "stage-6",
+      "payload": {
+        "message": "再想一想：白菜需要疏松又保水适中的土，哪种更合适？",
+        "hint": "白菜需要：疏松、保水适中。你可以回顾一下实验里发现的黏性和渗水性。",
+        "action": "redirect",
+        "scaffolds": [
+          "回顾实验证据",
+          "看看作物需求",
+          "想想壤土为什么更合适"
+        ]
+      }
+    },
+    {
+      "id": "3f7fc9cd-0bf1-497d-84dd-88fbe058acea",
+      "ts": "2026-06-24T14:12:37.950Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "0f9abd9d-f346-4f3f-89c7-e45e976853cd",
+      "ts": "2026-06-24T14:12:39.649Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "8955591e-a154-4a00-8e38-e7d2e1dc5df4",
+      "ts": "2026-06-24T14:12:40.792Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "6931ad43-7ec1-40e6-92b6-ec280fc3ac3b",
+      "ts": "2026-06-24T14:12:41.588Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": null,
+      "type": "quiz.answer",
+      "target": "match_白菜",
+      "payload": {
+        "quizType": "posttest",
+        "questionId": "match_白菜",
+        "answer": {
+          "crop": "白菜",
+          "section": "crop_match",
+          "soil": "loam",
+          "sentence": "因为我发现壤土疏松、保水适中，所以这种土适合白菜。"
+        },
+        "isCorrect": true
+      }
+    },
+    {
+      "id": "806a1f43-bb6d-4fb6-92cb-ffd6875f6916",
+      "ts": "2026-06-24T14:12:43.594Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "f4ff627e-aa63-4c63-a3fb-be13cee803f9",
+      "ts": "2026-06-24T14:12:44.618Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "ba48085d-8a9b-4dab-a8b6-1f26f6ab3ab8",
+      "ts": "2026-06-24T14:12:46.609Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "quiz.wrong_answer",
+      "target": "post_peanut_soil",
+      "payload": {
+        "quiz_id": "post_peanut",
+        "crop": "花生",
+        "section": "crop_match",
+        "field": "soil",
+        "student_answer": "黏质土",
+        "student_value": "clay",
+        "correct_answer": "沙质土",
+        "correct_value": "sand",
+        "is_correct": false
+      }
+    },
+    {
+      "id": "78b302b0-d757-4995-b68b-93636a2cdde1",
+      "ts": "2026-06-24T14:12:46.610Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "agent.auto_nudge",
+      "target": "stage-6",
+      "payload": {
+        "message": "再想一想：花生需要疏松透气、排水好的土，哪种更合适？",
+        "hint": "花生需要：疏松、透气、排水好。你可以回顾一下实验里发现的黏性和渗水性。",
+        "action": "redirect",
+        "scaffolds": [
+          "回顾实验证据",
+          "看看作物需求",
+          "想想沙质土为什么更合适"
+        ]
+      }
+    },
+    {
+      "id": "27702045-66c9-423e-81d8-e6ef496972db",
+      "ts": "2026-06-24T14:12:48.626Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "0390789e-8376-470d-8b02-f3b44b2d9366",
+      "ts": "2026-06-24T14:12:49.461Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": null,
+      "type": "quiz.answer",
+      "target": "match_花生",
+      "payload": {
+        "quizType": "posttest",
+        "questionId": "match_花生",
+        "answer": {
+          "crop": "花生",
+          "section": "crop_match",
+          "soil": "sand",
+          "sentence": "因为我发现沙质土疏松、透气、排水好，所以这种土适合花生。"
+        },
+        "isCorrect": true
+      }
+    },
+    {
+      "id": "78df1be5-de8e-439e-b1a2-5b3cb899763b",
+      "ts": "2026-06-24T14:12:49.907Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "3059b478-fede-434d-8b97-36a5d1e3fef5",
+      "ts": "2026-06-24T14:12:51.471Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "83c00997-7056-480a-8c2e-4c578164d073",
+      "ts": "2026-06-24T14:12:52.806Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "ad3ee87c-2302-4882-b128-32b7f1bd65d4",
+      "ts": "2026-06-24T14:12:56.205Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "bccd0d85-3f6c-489c-abac-1130ad790f39",
+      "ts": "2026-06-24T14:12:57.528Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "573bbb4b-14a0-43e6-9ce3-cbde2eb57321",
+      "ts": "2026-06-24T14:13:04.657Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "61c20222-5e93-4e75-9792-323857aa8d4a",
+      "ts": "2026-06-24T14:13:06.250Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "b6a13143-9002-4c86-9f33-2762061f2b22",
+      "ts": "2026-06-24T14:13:07.843Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "43740cf0-cc6f-4dcb-b6ea-2f5332920fad",
+      "ts": "2026-06-24T14:13:09.192Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "2e32778f-be94-4a32-b953-2654faf45310",
+      "ts": "2026-06-24T14:13:25.257Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "244a639c-424c-4492-ae2b-35643343665a",
+      "ts": "2026-06-24T14:13:26.381Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "c708016d-7d54-4240-9def-98b67ce8e191",
+      "ts": "2026-06-24T14:13:27.826Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "bf29928c-b576-4786-a34b-42ad644e20e5",
+      "ts": "2026-06-24T14:13:28.937Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "61705df5-e0b5-4fe8-bb18-33b72360d3ec",
+      "ts": "2026-06-24T14:13:31.057Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "agent.scaffold_apply",
+      "target": "scaffold",
+      "payload": {
+        "template": "检查我的理由"
+      }
+    },
+    {
+      "id": "6e13920c-e9a3-4ab4-af4a-f95a0c696254",
+      "ts": "2026-06-24T14:13:37.142Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "agent.scaffold_apply",
+      "target": "scaffold",
+      "payload": {
+        "template": "帮我写反思"
+      }
+    },
+    {
+      "id": "c6fe6684-6999-4f24-8b56-b7b444e2561d",
+      "ts": "2026-06-24T14:13:49.807Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "agent.student_question",
+      "target": "ask",
+      "payload": {
+        "question": "帮我写反思",
+        "on_topic": true,
+        "source": "llm"
+      }
+    },
+    {
+      "id": "529f30ba-e211-4ffb-912c-4cf5f43ef92c",
+      "ts": "2026-06-24T14:14:04.358Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "agent.student_question",
+      "target": "ask",
+      "payload": {
+        "question": "能不能提供范例",
+        "on_topic": true,
+        "source": "llm"
+      }
+    },
+    {
+      "id": "be2ea23a-9ab6-4c40-9966-7933c035859c",
+      "ts": "2026-06-24T14:14:28.461Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "agent.student_question",
+      "target": "ask",
+      "payload": {
+        "question": "土壤和农作物关系是什么",
+        "on_topic": true,
+        "source": "llm"
+      }
+    },
+    {
+      "id": "f6359982-cd90-473b-b938-c622caedd610",
+      "ts": "2026-06-24T14:14:33.367Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "agent.scaffold_apply",
+      "target": "scaffold",
+      "payload": {
+        "template": "帮我匹配作物"
+      }
+    },
+    {
+      "id": "3fe8cd37-e167-4b38-923c-201330cac243",
+      "ts": "2026-06-24T14:14:35.314Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.save",
+      "target": "stage-6",
+      "payload": {
+        "completionRate": 1,
+        "completed": true
+      }
+    },
+    {
+      "id": "74ec3c96-5fb1-4c0e-a469-3d2c24f0eea3",
+      "ts": "2026-06-24T14:14:36.931Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "stage.submission_save",
+      "target": "stage-6",
+      "payload": {
+        "stage_key": "conclusion",
+        "completion_rate": 1,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "ec4caebf-0a06-40f8-aea6-6afaa7efac78",
+      "ts": "2026-06-24T14:15:14.837Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-74ae531b-54d0-46b6-b06d-8c3e5458e319",
+      "experiment": "soil",
+      "groupName": "第7组",
+      "stage": 6,
+      "type": "agent.student_question",
+      "target": "ask",
+      "payload": {
+        "question": "探究实验要注意什么",
+        "on_topic": true,
+        "source": "llm"
+      }
+    },
+    {
+      "id": "4ffd898a-3cf3-4803-b03f-2a074871dedc",
+      "ts": "2026-06-24T14:21:11.142Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 0,
+      "type": "stage.save",
+      "target": "stage-0",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "de00b874-304d-4c95-9538-016bd4158e57",
+      "ts": "2026-06-24T14:21:12.211Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 0,
+      "type": "stage.submission_save",
+      "target": "stage-0",
+      "payload": {
+        "stage_key": "pretest",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "809ff031-a9fc-42c1-b40e-4a88ab0f0e21",
+      "ts": "2026-06-24T14:21:54.147Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 0,
+      "type": "agent.idle_trigger",
+      "target": "stage-0",
+      "payload": {
+        "stage": 0
+      }
+    },
+    {
+      "id": "621e6911-08d2-4d86-b1e1-ef832ee994d9",
+      "ts": "2026-06-24T14:22:53.800Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 0,
+      "type": "stage.save",
+      "target": "stage-0",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "33173e36-384d-4a05-96e3-0747ff404f40",
+      "ts": "2026-06-24T14:22:56.158Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 0,
+      "type": "stage.submission_save",
+      "target": "stage-0",
+      "payload": {
+        "stage_key": "pretest",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "e4322681-85f4-486b-b32a-f0743a46859e",
+      "ts": "2026-06-24T14:22:59.815Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 0,
+      "type": "stage.save",
+      "target": "stage-0",
+      "payload": {
+        "completionRate": 1,
+        "completed": true
+      }
+    },
+    {
+      "id": "5724065b-3b23-4351-9ced-5b643ccac576",
+      "ts": "2026-06-24T14:23:02.065Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 0,
+      "type": "stage.submission_save",
+      "target": "stage-0",
+      "payload": {
+        "stage_key": "pretest",
+        "completion_rate": 1,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "291548b4-4920-42a0-8a17-2fb9acca3474",
+      "ts": "2026-06-24T14:23:55.112Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 1,
+      "type": "agent.idle_trigger",
+      "target": "stage-1",
+      "payload": {
+        "stage": 1
+      }
+    },
+    {
+      "id": "11d4834c-9db2-4075-8269-a3eb71130ba8",
+      "ts": "2026-06-24T14:24:46.596Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 1,
+      "type": "agent.idle_trigger",
+      "target": "stage-1",
+      "payload": {
+        "stage": 1
+      }
+    },
+    {
+      "id": "10e0cdb6-0228-4207-8651-e0b9439019d8",
+      "ts": "2026-06-24T14:25:37.697Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 1,
+      "type": "agent.idle_trigger",
+      "target": "stage-1",
+      "payload": {
+        "stage": 1
+      }
+    },
+    {
+      "id": "6ba68976-9a25-478b-bf3e-7e45c75bd602",
+      "ts": "2026-06-24T14:26:27.844Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 1,
+      "type": "agent.idle_trigger",
+      "target": "stage-1",
+      "payload": {
+        "stage": 1
+      }
+    },
+    {
+      "id": "0bf5f615-d039-444e-8410-952dba494ac6",
+      "ts": "2026-06-24T14:27:18.519Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 1,
+      "type": "agent.idle_trigger",
+      "target": "stage-1",
+      "payload": {
+        "stage": 1
+      }
+    },
+    {
+      "id": "dde5a472-50eb-4fbd-b063-805be0df0a5f",
+      "ts": "2026-06-24T14:28:10.803Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 1,
+      "type": "agent.idle_trigger",
+      "target": "stage-1",
+      "payload": {
+        "stage": 1
+      }
+    },
+    {
+      "id": "77a6f58e-f512-4a25-b43f-765ea9bbc606",
+      "ts": "2026-06-24T14:29:02.896Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 1,
+      "type": "agent.idle_trigger",
+      "target": "stage-1",
+      "payload": {
+        "stage": 1
+      }
+    },
+    {
+      "id": "eabb4412-f393-4655-a7ef-348a9d50474e",
+      "ts": "2026-06-24T14:29:55.312Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 1,
+      "type": "agent.idle_trigger",
+      "target": "stage-1",
+      "payload": {
+        "stage": 1
+      }
+    },
+    {
+      "id": "7736fb4e-9c86-4caf-8757-bf45804315bb",
+      "ts": "2026-06-24T14:30:47.845Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 1,
+      "type": "agent.idle_trigger",
+      "target": "stage-1",
+      "payload": {
+        "stage": 1
+      }
+    },
+    {
+      "id": "1d9e583f-2cd2-4270-b94e-19d9bbee4897",
+      "ts": "2026-06-25T04:12:39.990Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0,
+        "completed": false
+      }
+    },
+    {
+      "id": "f695d1ab-c856-4e01-b37c-46e89849236c",
+      "ts": "2026-06-25T04:12:41.026Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-dd6a3717-1977-44ac-8bbf-c724bcb33ad0",
+      "experiment": "soil",
+      "groupName": "第9组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "8a5aafe9-41bc-4ecd-a131-bc939bfc8ea4",
+      "ts": "2026-06-25T04:13:01.820Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 0,
+      "type": "stage.save",
+      "target": "stage-0",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "d095f39d-e971-493b-bc5b-454fc48cab57",
+      "ts": "2026-06-25T04:13:02.806Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 0,
+      "type": "stage.submission_save",
+      "target": "stage-0",
+      "payload": {
+        "stage_key": "pretest",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "54294c2d-8548-4a88-a444-fc57991588fc",
+      "ts": "2026-06-25T04:13:44.913Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 0,
+      "type": "agent.idle_trigger",
+      "target": "stage-0",
+      "payload": {
+        "stage": 0
+      }
+    },
+    {
+      "id": "cfcdf32b-17ec-450c-8530-b419deed83fa",
+      "ts": "2026-06-25T04:15:55.807Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 0,
+      "type": "stage.save",
+      "target": "stage-0",
+      "payload": {
+        "completionRate": 1,
+        "completed": true
+      }
+    },
+    {
+      "id": "54d5a735-a91d-4646-a6ee-477b681421fa",
+      "ts": "2026-06-25T04:15:58.115Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 0,
+      "type": "stage.submission_save",
+      "target": "stage-0",
+      "payload": {
+        "stage_key": "pretest",
+        "completion_rate": 1,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "1cfda59a-c886-4a4f-b8c5-3bfafc4ffc96",
+      "ts": "2026-06-25T04:17:55.720Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 1,
+      "type": "agent.idle_trigger",
+      "target": "stage-1",
+      "payload": {
+        "stage": 1
+      }
+    },
+    {
+      "id": "c8e6331d-6faa-4b9c-9d03-da1ade08e64e",
+      "ts": "2026-06-25T04:19:29.907Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 1,
+      "type": "agent.idle_trigger",
+      "target": "stage-1",
+      "payload": {
+        "stage": 1
+      }
+    },
+    {
+      "id": "033fc234-9c94-4545-afd1-6ac213f52cd9",
+      "ts": "2026-06-25T04:20:19.170Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0.8,
+        "completed": true
+      }
+    },
+    {
+      "id": "5747baf7-55ef-464b-a4da-6e4379253fc0",
+      "ts": "2026-06-25T04:20:21.504Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0.8,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "22251e6d-5a0c-44b3-8123-aae625d56e30",
+      "ts": "2026-06-25T04:21:09.564Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 2,
+      "type": "agent.idle_trigger",
+      "target": "stage-2",
+      "payload": {
+        "stage": 2
+      }
+    },
+    {
+      "id": "f69f3956-80f9-4215-adbc-4ff7ce2ae330",
+      "ts": "2026-06-25T04:21:50.668Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 2,
+      "type": "stage.save",
+      "target": "stage-2",
+      "payload": {
+        "completionRate": 0.6666666666666666,
+        "completed": false
+      }
+    },
+    {
+      "id": "301577ff-a75f-47eb-b954-68401ba47516",
+      "ts": "2026-06-25T04:21:51.163Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 2,
+      "type": "stage.save",
+      "target": "stage-2",
+      "payload": {
+        "completionRate": 0.6666666666666666,
+        "completed": true
+      }
+    },
+    {
+      "id": "486de64e-0e57-420e-9090-04caf7616008",
+      "ts": "2026-06-25T04:21:53.093Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 2,
+      "type": "stage.submission_save",
+      "target": "stage-2",
+      "payload": {
+        "stage_key": "guess",
+        "completion_rate": 0.6666666666666666,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "08f5969b-b8e9-49ab-b4cd-665808295585",
+      "ts": "2026-06-25T04:21:53.098Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 2,
+      "type": "stage.submission_save",
+      "target": "stage-2",
+      "payload": {
+        "stage_key": "guess",
+        "completion_rate": 0.6666666666666666,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "a1a5fd3a-137a-496f-b711-9706ec3f4c9e",
+      "ts": "2026-06-25T04:22:41.908Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 3,
+      "type": "agent.idle_trigger",
+      "target": "stage-3",
+      "payload": {
+        "stage": 3
+      }
+    },
+    {
+      "id": "c39fd25f-1f83-4370-bf64-5eb40aa9b922",
+      "ts": "2026-06-25T04:23:57.906Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 3,
+      "type": "agent.idle_trigger",
+      "target": "stage-3",
+      "payload": {
+        "stage": 3
+      }
+    },
+    {
+      "id": "bad025d6-b6df-4882-b57c-2153f635ab0c",
+      "ts": "2026-06-25T04:24:36.820Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 3,
+      "type": "stage.save",
+      "target": "stage-3",
+      "payload": {
+        "completionRate": 0.25,
+        "completed": false
+      }
+    },
+    {
+      "id": "d2f42828-b8bb-44c4-97fc-2c340491f7aa",
+      "ts": "2026-06-25T04:24:39.053Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 3,
+      "type": "stage.submission_save",
+      "target": "stage-3",
+      "payload": {
+        "stage_key": "sticky_exp",
+        "completion_rate": 0.25,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "02292f90-ca66-4124-b0f4-e3e67d32e0e6",
+      "ts": "2026-06-25T04:24:41.626Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 3,
+      "type": "stage.save",
+      "target": "stage-3",
+      "payload": {
+        "completionRate": 0.75,
+        "completed": true
+      }
+    },
+    {
+      "id": "b8c541b9-6f97-44c5-9072-66ac145a08ea",
+      "ts": "2026-06-25T04:24:42.630Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 3,
+      "type": "stage.submission_save",
+      "target": "stage-3",
+      "payload": {
+        "stage_key": "sticky_exp",
+        "completion_rate": 0.75,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "b4a31263-a04a-4936-925d-72b21ed3beaf",
+      "ts": "2026-06-25T04:24:57.166Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.2,
+        "completed": false
+      }
+    },
+    {
+      "id": "c1cd2e97-0083-4951-90a8-50dda2acb843",
+      "ts": "2026-06-25T04:24:58.279Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.2,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "129d9509-1d13-4dc4-b61b-d2215a079da7",
+      "ts": "2026-06-25T04:24:59.696Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.2,
+        "completed": false
+      }
+    },
+    {
+      "id": "fba3c024-0ee3-412f-97d4-1d34e49dba47",
+      "ts": "2026-06-25T04:25:00.740Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.2,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "a48f06dc-6d21-412e-923d-6754ff75815a",
+      "ts": "2026-06-25T04:25:42.910Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 4,
+      "type": "agent.idle_trigger",
+      "target": "stage-4",
+      "payload": {
+        "stage": 4
+      }
+    },
+    {
+      "id": "cff1112c-c5cd-4e30-8d44-484d1b001f70",
+      "ts": "2026-06-25T04:26:06.992Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.6,
+        "completed": false
+      }
+    },
+    {
+      "id": "37874369-5836-4c1d-87d3-8deac6c82dcb",
+      "ts": "2026-06-25T04:26:10.839Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.8,
+        "completed": false
+      }
+    },
+    {
+      "id": "4647e3df-fc04-40e4-a2a8-90ff7c21abf0",
+      "ts": "2026-06-25T04:26:13.100Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 4,
+      "type": "stage.save",
+      "target": "stage-4",
+      "payload": {
+        "completionRate": 0.8,
+        "completed": true
+      }
+    },
+    {
+      "id": "8742e12a-aa96-479c-9e1d-a5762744d479",
+      "ts": "2026-06-25T04:26:20.611Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.8,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "2d7d26ec-723f-4301-9f32-21eb74b21ffa",
+      "ts": "2026-06-25T04:26:21.019Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.6,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "12bc7615-adbb-43a2-8d8d-070b0c56f214",
+      "ts": "2026-06-25T04:26:21.022Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 4,
+      "type": "stage.submission_save",
+      "target": "stage-4",
+      "payload": {
+        "stage_key": "drain_exp",
+        "completion_rate": 0.8,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "c5d765ee-6767-4024-877b-89d78cc101a6",
+      "ts": "2026-06-25T04:26:36.772Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 5,
+      "type": "stage.save",
+      "target": "stage-5",
+      "payload": {
+        "completionRate": 0.75,
+        "completed": false
+      }
+    },
+    {
+      "id": "03c1d92e-9431-4e24-8b37-e62239e8f4ec",
+      "ts": "2026-06-25T04:26:37.075Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 5,
+      "type": "stage.save",
+      "target": "stage-5",
+      "payload": {
+        "completionRate": 0.75,
+        "completed": true
+      }
+    },
+    {
+      "id": "85ff8c34-ef03-4a48-abdf-895f928476f4",
+      "ts": "2026-06-25T04:26:37.985Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 5,
+      "type": "stage.submission_save",
+      "target": "stage-5",
+      "payload": {
+        "stage_key": "evidence",
+        "completion_rate": 0.75,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "2c284191-e314-4ee9-9e54-aa67edb34e59",
+      "ts": "2026-06-25T04:26:38.082Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 5,
+      "type": "stage.submission_save",
+      "target": "stage-5",
+      "payload": {
+        "stage_key": "evidence",
+        "completion_rate": 0.75,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "72227f74-67e9-45a2-a38b-0985ea5362fd",
+      "ts": "2026-06-25T04:27:25.541Z",
+      "runId": "soil-9a466723-b101-48c4-8b2a-2177a0595955-72296e9e-5dcd-4e75-8637-a810e3a78f51",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 6,
+      "type": "agent.idle_trigger",
+      "target": "stage-6",
+      "payload": {
+        "stage": 6
+      }
+    },
+    {
+      "id": "419ed8a1-4bd6-4ffa-9a93-eaa8f0c06e4d",
+      "ts": "2026-07-16T02:18:36.271Z",
+      "runId": "soil-37f7f07f-d473-4343-9cde-64ce0b8e9d69-d7d01ecc-37da-49da-acbc-dc7e8b3e06cc",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 0,
+      "type": "stage.save",
+      "target": "stage-0",
+      "payload": {
+        "completionRate": 0.5,
+        "completed": false
+      }
+    },
+    {
+      "id": "1ffe4f3e-bea4-4076-ad98-7ac218815dd8",
+      "ts": "2026-07-16T02:18:37.254Z",
+      "runId": "soil-37f7f07f-d473-4343-9cde-64ce0b8e9d69-d7d01ecc-37da-49da-acbc-dc7e8b3e06cc",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 0,
+      "type": "stage.submission_save",
+      "target": "stage-0",
+      "payload": {
+        "stage_key": "pretest",
+        "completion_rate": 0.5,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "505e0fed-d71d-48cf-a8fa-8b438de7376b",
+      "ts": "2026-07-16T02:18:49.791Z",
+      "runId": "soil-37f7f07f-d473-4343-9cde-64ce0b8e9d69-d7d01ecc-37da-49da-acbc-dc7e8b3e06cc",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 0,
+      "type": "stage.save",
+      "target": "stage-0",
+      "payload": {
+        "completionRate": 1,
+        "completed": false
+      }
+    },
+    {
+      "id": "018f70b4-b6cd-40ef-9c8a-c48df0628189",
+      "ts": "2026-07-16T02:18:50.164Z",
+      "runId": "soil-37f7f07f-d473-4343-9cde-64ce0b8e9d69-d7d01ecc-37da-49da-acbc-dc7e8b3e06cc",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 0,
+      "type": "stage.save",
+      "target": "stage-0",
+      "payload": {
+        "completionRate": 1,
+        "completed": true
+      }
+    },
+    {
+      "id": "d285a248-2d6d-42d6-a3a4-7259bac75a74",
+      "ts": "2026-07-16T02:18:50.834Z",
+      "runId": "soil-37f7f07f-d473-4343-9cde-64ce0b8e9d69-d7d01ecc-37da-49da-acbc-dc7e8b3e06cc",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 0,
+      "type": "stage.submission_save",
+      "target": "stage-0",
+      "payload": {
+        "stage_key": "pretest",
+        "completion_rate": 1,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "a7270c0e-502c-4253-9506-dd5a8f05500f",
+      "ts": "2026-07-16T02:18:51.245Z",
+      "runId": "soil-37f7f07f-d473-4343-9cde-64ce0b8e9d69-d7d01ecc-37da-49da-acbc-dc7e8b3e06cc",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 0,
+      "type": "stage.submission_save",
+      "target": "stage-0",
+      "payload": {
+        "stage_key": "pretest",
+        "completion_rate": 1,
+        "is_completed": true
+      }
+    },
+    {
+      "id": "49cbba52-c2da-454e-ab05-e36e177fc9a9",
+      "ts": "2026-07-16T02:19:12.164Z",
+      "runId": "soil-37f7f07f-d473-4343-9cde-64ce0b8e9d69-d7d01ecc-37da-49da-acbc-dc7e8b3e06cc",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 1,
+      "type": "stage.save",
+      "target": "stage-1",
+      "payload": {
+        "completionRate": 0.2,
+        "completed": false
+      }
+    },
+    {
+      "id": "7aeb2986-ef44-45d9-991a-5989695f01f2",
+      "ts": "2026-07-16T02:19:13.181Z",
+      "runId": "soil-37f7f07f-d473-4343-9cde-64ce0b8e9d69-d7d01ecc-37da-49da-acbc-dc7e8b3e06cc",
+      "experiment": "soil",
+      "groupName": "第6组",
+      "stage": 1,
+      "type": "stage.submission_save",
+      "target": "stage-1",
+      "payload": {
+        "stage_key": "observe",
+        "completion_rate": 0.2,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "b3223ab7-d7d8-40f0-8d9d-bd3360b7935c",
+      "ts": "2026-07-16T06:34:42.731Z",
+      "runId": "soil-5989bb60-2e07-4ffa-b890-7e341c48dca9-c142b3ba-ff8a-4a75-ad23-44db7017df6c",
+      "experiment": "soil",
+      "groupName": "第2组",
+      "stage": 3,
+      "type": "stage.save",
+      "target": "stage-3",
+      "payload": {
+        "completionRate": 0,
+        "completed": false
+      }
+    },
+    {
+      "id": "410cbf0d-b0e1-4459-b0c9-ae331e32e9bc",
+      "ts": "2026-07-16T06:34:43.795Z",
+      "runId": "soil-5989bb60-2e07-4ffa-b890-7e341c48dca9-c142b3ba-ff8a-4a75-ad23-44db7017df6c",
+      "experiment": "soil",
+      "groupName": "第2组",
+      "stage": 3,
+      "type": "stage.submission_save",
+      "target": "stage-3",
+      "payload": {
+        "stage_key": "sticky_exp",
+        "completion_rate": 0,
+        "is_completed": false
+      }
+    },
+    {
+      "id": "d7032e66-b075-4f66-8662-4b1e726b6cd6",
+      "ts": "2026-07-16T06:34:45.905Z",
+      "runId": "soil-5989bb60-2e07-4ffa-b890-7e341c48dca9-c142b3ba-ff8a-4a75-ad23-44db7017df6c",
+      "experiment": "soil",
+      "groupName": "第2组",
+      "stage": 3,
+      "type": "agent.help_click",
+      "target": "v2-float-fab",
+      "payload": {
+        "help_count": 1
+      }
+    },
+    {
+      "id": "8488160f-1dab-4237-bb98-cce8c7ac85f8",
+      "ts": "2026-07-16T06:34:45.906Z",
+      "runId": "soil-5989bb60-2e07-4ffa-b890-7e341c48dca9-c142b3ba-ff8a-4a75-ad23-44db7017df6c",
+      "experiment": "soil",
+      "groupName": "第2组",
+      "stage": 3,
+      "type": "agent.decision",
+      "target": "stage-3",
+      "payload": {
+        "action": "scaffold",
+        "message": "我可以帮你：",
+        "trigger": "help_click",
+        "metrics": {
+          "helpClicks": 1,
+          "coreFilled": 0,
+          "coreTotal": 4,
+          "source": "local"
+        }
+      }
+    },
+    {
+      "id": "e2c39f7c-d898-4063-aa4e-4ed96024cc26",
+      "ts": "2026-07-16T06:35:33.447Z",
+      "runId": "soil-5989bb60-2e07-4ffa-b890-7e341c48dca9-c142b3ba-ff8a-4a75-ad23-44db7017df6c",
+      "experiment": "soil",
+      "groupName": "第2组",
+      "stage": 3,
+      "type": "agent.idle_trigger",
+      "target": "stage-3",
+      "payload": {
+        "stage": 3
+      }
+    },
+    {
+      "id": "3179c421-a5a2-4e0a-b451-5b4eca52d2ce",
+      "ts": "2026-07-16T06:45:19.623Z",
+      "runId": "soil-5989bb60-2e07-4ffa-b890-7e341c48dca9-c142b3ba-ff8a-4a75-ad23-44db7017df6c",
+      "experiment": "soil",
+      "groupName": "第2组",
+      "stage": 3,
+      "type": "agent.idle_trigger",
+      "target": "stage-3",
+      "payload": {
+        "stage": 3
+      }
+    }
+  ]
+}

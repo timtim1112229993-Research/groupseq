@@ -1,0 +1,14 @@
+{
+  "cells": 147,
+  "cells_by_arm": {
+    "calibrated_dom": 3,
+    "controlled_dom": 144
+  },
+  "seed": 20261125,
+  "size": {
+    "permutations": 4999,
+    "replications": 2000,
+    "resamples": 1999
+  },
+  "trial": false
+}

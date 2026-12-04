@@ -1,0 +1,75 @@
+{
+  "cases": 23,
+  "exchanges": 602,
+  "exchanges_by_class": {
+    "A": 186,
+    "B": 416
+  },
+  "exchanges_by_initiator": {
+    "student": 337,
+    "system": 24,
+    "timer": 241
+  },
+  "exchanges_by_trigger": {
+    "ASK": 86,
+    "HELP": 155,
+    "IDLE": 241,
+    "NEXT": 70,
+    "REMINDER": 24,
+    "UPTAKE": 26
+  },
+  "pair_offset_seconds": {
+    "HELP": {
+      "max": 0,
+      "median": -3.0,
+      "min": -15
+    },
+    "IDLE": {
+      "max": 25,
+      "median": 4.0,
+      "min": 1
+    }
+  },
+  "paired_exchanges_by_trigger": {
+    "HELP": 155,
+    "IDLE": 239
+  },
+  "pairs_with_stage_mismatch": 0,
+  "reconciliation": {
+    "exchanges_covering_matched_rows": 602,
+    "inherited_rows": 1002,
+    "inherited_student_initiated_rows_that_are_agent_decisions": 156,
+    "inherited_student_initiated_rows_that_are_timer_triggers": 243,
+    "inherited_without_raw_record": 0,
+    "matched_rows_in_scope": 996,
+    "matched_rows_joined_into_a_pair": 788,
+    "matched_rows_now_out_of_scope": {
+      "outside_session_window": 6
+    },
+    "matched_to_a_raw_record": 1002,
+    "raw_records_absent_from_inherited": {
+      "teacher_test_group": 18
+    }
+  },
+  "records_excluded": {
+    "outside_session_window": 6,
+    "teacher_test_group": 18
+  },
+  "records_in_scope": 996,
+  "records_linked": 996,
+  "records_read": 1020,
+  "reminders_linked_to_a_quiz_error": {
+    "yes": 24
+  },
+  "tied_exchanges": 77,
+  "unpaired_by_trigger_and_action": {
+    "ASK/reply": 86,
+    "IDLE/none": 2,
+    "NEXT/probe": 43,
+    "NEXT/redirect": 1,
+    "NEXT/release": 8,
+    "NEXT/scaffold": 18,
+    "REMINDER/none": 24,
+    "UPTAKE/none": 26
+  }
+}

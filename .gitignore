@@ -1,6 +1,8 @@
-# Inputs, intermediate tables and outputs stay in local restricted custody.
-# Only source code, configuration, environment specification, synthetic
-# demonstration data and run provenance may be tracked.
+# Source code, configuration, environment specification, run provenance and
+# the data release may be tracked. The data release is the analysed records
+# and the outputs of the recorded runs, under data/raw and data/outputs; the
+# tests hold every file there to a recorded digest. The working folder, local
+# paths and every other data or output file are never tracked.
 
 # Stage outputs of every kind
 work/
@@ -26,6 +28,10 @@ config/paths.local.json
 *.pdf
 *.docx
 *.log
+
+# The data release
+!data/raw/**
+!data/outputs/**
 
 # Interpreter and test caches
 __pycache__/

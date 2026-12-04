@@ -1,0 +1,21 @@
+{
+  "cells": {
+    "calibrated_new": 3,
+    "controlled_new": 270,
+    "opposing": 90
+  },
+  "replications": 2000,
+  "rows_with_undefined_replications": 52,
+  "rules": {
+    "coverage": [
+      0.925,
+      0.975
+    ],
+    "false_positive": [
+      0.025,
+      0.075
+    ]
+  },
+  "seed": 20261124,
+  "undefined_replications_max": 231
+}

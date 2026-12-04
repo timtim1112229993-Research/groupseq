@@ -1,8 +1,10 @@
 """Guard tests on the release boundary and on reproducibility.
 
-Release boundary: inputs, intermediate tables and outputs are never tracked;
-run provenance holds digests and settings only; no tracked file names a
-manuscript, a working document or an automated tool. Reproducibility: the
+Release boundary: the working folder and local paths are never tracked, and
+data files are tracked in the data release only, whose content is fixed by
+its own tests; run provenance holds digests and settings only; no tracked
+file outside the released records names a manuscript, a working document or
+an automated tool. Reproducibility: the
 modules that produced each simulation are unchanged since their run, stored
 outputs match their manifests, and stored work can be produced again.
 
@@ -33,6 +35,9 @@ REQUIRED_IGNORES = {
 }
 TRACKABLE_SUFFIXES = {".py", ".json", ".ini", ".txt", ".md", ".cff", ".toml", ".cfg", ".yml", ".yaml"}
 TRACKABLE_NAMES = {".gitignore", ".gitattributes", "LICENSE"}
+# The data release: the two folders in which records and recorded outputs may be tracked as they are.
+RELEASE_FOLDERS = ("data/raw/", "data/outputs/")
+REQUIRED_EXCEPTIONS = {"!" + folder + "**" for folder in RELEASE_FOLDERS}
 MANIFEST_KEYS = {
     "code_state", "command", "environment", "input_digests", "output_digests", "parameters", "run_started_utc", "seed",
     "stages",
@@ -65,17 +70,32 @@ def ignore_patterns() -> list[str]:
     return [line.strip() for line in lines if line.strip() and not line.startswith("#")]
 
 
+def is_released(relative: str) -> bool:
+    """Whether a path lies in the data release."""
+    return relative.startswith(RELEASE_FOLDERS)
+
+
 def is_ignored(relative: str, patterns: list[str]) -> bool:
-    """A small reading of the ignore rules: folder names, anchored paths and file-name patterns."""
+    """A small reading of the ignore rules: folder names, anchored paths, file-name patterns and exceptions.
+
+    An exception of the form `!folder/**` takes a file back in that a file-name
+    pattern or an anchored path left out. It cannot take back a file inside an
+    ignored folder, as in the rules themselves.
+    """
     parts = relative.split("/")
+    excepted = any(
+        relative.startswith(pattern[1:-2]) for pattern in patterns if pattern.startswith("!") and pattern.endswith("/**")
+    )
     for pattern in patterns:
+        if pattern.startswith("!"):
+            continue
         if pattern.endswith("/"):
             if pattern[:-1] in parts[:-1]:
                 return True
         elif "/" in pattern:
-            if fnmatch.fnmatch(relative, pattern):
+            if fnmatch.fnmatch(relative, pattern) and not excepted:
                 return True
-        elif fnmatch.fnmatch(parts[-1], pattern):
+        elif fnmatch.fnmatch(parts[-1], pattern) and not excepted:
             return True
     return False
 
@@ -98,10 +118,14 @@ def boundary_faults(relative: str) -> list[str]:
         faults.append("stage output")
     if relative == "config/paths.local.json":
         faults.append("local paths")
+    if is_released(relative):
+        if path.suffix not in (".csv", ".json", ".md"):
+            faults.append("file type in the data release")
+        return faults
     if path.suffix not in TRACKABLE_SUFFIXES and path.name not in TRACKABLE_NAMES:
         faults.append("file type")
     if path.suffix == ".json" and path.parts[0] not in ("config", "provenance"):
-        faults.append("data file outside configuration and provenance")
+        faults.append("data file outside configuration, provenance and the data release")
     return faults
 
 
@@ -167,7 +191,9 @@ def named_people() -> tuple[list[str], list[str]]:
 
 
 def test_ignore_rules_cover_every_data_and_output_location():
-    assert REQUIRED_IGNORES <= set(ignore_patterns())
+    patterns = ignore_patterns()
+    assert REQUIRED_IGNORES <= set(patterns)
+    assert {pattern for pattern in patterns if pattern.startswith("!")} == REQUIRED_EXCEPTIONS
 
 
 def test_files_are_stored_exactly_as_written():
@@ -184,13 +210,22 @@ def test_ignore_reader_follows_the_rules_it_is_given():
     assert is_ignored("config/paths.local.json", patterns) and not is_ignored("config/pipeline.json", patterns)
     assert is_ignored("tests/data/table.csv", patterns) and is_ignored("src/groupseq/__pycache__/x.pyc", patterns)
     assert not is_ignored("src/groupseq/study.py", patterns) and not is_ignored("workbench.py", patterns)
+    patterns += ["!data/raw/**", "!data/outputs/**"]
+    assert not is_ignored("data/raw/class_A/export.csv", patterns)
+    assert not is_ignored("data/outputs/03_coded/coded_events.csv", patterns)
+    assert is_ignored("data/table.csv", patterns) and is_ignored("data/other/table.csv", patterns)
+    assert is_ignored("tests/data/table.csv", patterns) and is_ignored("work/data/raw/table.csv", patterns)
+    assert is_ignored("data/raw/__pycache__/x.pyc", patterns)
 
 
 def test_boundary_check_names_each_kind_of_forbidden_file():
     assert boundary_faults("work/03_coded/coded_events.csv")
     assert boundary_faults("config/paths.local.json") and boundary_faults("figures/plot.png")
     assert boundary_faults("results/estimates.json") and boundary_faults("notes/table.docx")
-    for fine in ("src/groupseq/study.py", "config/pipeline.json", "provenance/input_digests.json", ".gitignore", "pytest.ini"):
+    assert boundary_faults("data/table.csv") and boundary_faults("data/other/table.json")
+    assert boundary_faults("data/raw/class_A/photo.jpg") and boundary_faults("data/outputs/plot.png")
+    for fine in ("src/groupseq/study.py", "config/pipeline.json", "provenance/input_digests.json", ".gitignore", "pytest.ini",
+                 "data/README.md", "data/raw/class_A/export.csv", "data/outputs/03_coded/codebook.json"):
         assert boundary_faults(fine) == []
 
 
@@ -224,7 +259,10 @@ def test_commit_history_names_no_manuscript_document_or_tool():
 
 
 def test_tracked_text_is_plain_and_names_no_manuscript_document_or_tool():
+    """Released records are kept as collected and are held to their digests instead; see the data release tests."""
     for relative in would_be_tracked():
+        if is_released(relative):
+            continue
         raw = (PIPELINE_DIR / relative).read_bytes()
         assert raw.isascii(), f"{relative} holds a byte outside ASCII"
         text = raw.decode("ascii").lower()
@@ -239,7 +277,7 @@ def test_people_are_named_in_the_citation_file_and_nowhere_else():
         pytest.skip("no citation file")
     assert len(names) >= 1 and len(identifiers) >= 1
     for relative in would_be_tracked():
-        if relative == CITATION_FILE:
+        if relative == CITATION_FILE or is_released(relative):
             continue
         text = (PIPELINE_DIR / relative).read_bytes().decode("ascii").lower()
         found = [word for word in names + identifiers if word in text]

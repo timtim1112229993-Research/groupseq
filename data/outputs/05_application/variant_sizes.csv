@@ -1,0 +1,4 @@
+variant,groups,events,transitions
+main,23,602,579
+without_longest_group,22,465,443
+rapid_repeats_merged,23,490,467

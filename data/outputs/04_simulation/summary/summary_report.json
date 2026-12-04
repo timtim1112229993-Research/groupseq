@@ -1,0 +1,21 @@
+{
+  "borderline_se": 2.0,
+  "cells": {
+    "calibrated": 3,
+    "controlled": 270,
+    "network": 30
+  },
+  "replications": 2000,
+  "rows_with_undefined_replications": 12,
+  "rules": {
+    "coverage": [
+      0.925,
+      0.975
+    ],
+    "false_positive": [
+      0.025,
+      0.075
+    ]
+  },
+  "undefined_replications_max": 22
+}

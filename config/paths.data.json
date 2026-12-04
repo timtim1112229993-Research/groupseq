@@ -1,0 +1,25 @@
+{
+  "input_root": "data/raw",
+  "class_folders": {
+    "A": "class_A",
+    "B": "class_B"
+  },
+  "file_patterns": {
+    "agent_all": "^export-agent-all-{code}.*\\.csv$",
+    "agent_logs": "^export-agent-logs-{code}.*\\.csv$",
+    "groups": "^export-groups-{code}.*\\.csv$",
+    "quiz_wrong": "^export-quiz-wrong-{code}.*\\.csv$",
+    "stats": "^export-{code}-stats.*\\.json$",
+    "process": "^export-{code}-(?!stats).*\\.csv$",
+    "device": "^export-data-.*\\.json$"
+  },
+  "optional_kinds": [
+    "device"
+  ],
+  "inherited_event_table": [
+    "inherited",
+    "event_table.csv"
+  ],
+  "work_dir": "work/release",
+  "provenance_dir": "work/release/provenance"
+}

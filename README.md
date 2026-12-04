@@ -6,10 +6,12 @@ the procedures, the simulation code that compares them, and the code that
 applies them to exported interaction logs.
 
 It holds source code, configuration, an environment specification, a generator
-of synthetic demonstration inputs and the provenance of the recorded runs. It
-holds no data and no result. Inputs, intermediate tables and outputs of every
-kind stay in restricted custody and are never tracked; the ignore rules and
-the guard tests enforce this.
+of synthetic demonstration inputs, the provenance of the recorded runs, and a
+data release under `data/`: the records that were analysed and the outputs of
+the recorded runs. Every released file is held by a test to a digest that a
+recorded run stated. The working folder, local paths and any other data or
+output file are never tracked; the ignore rules and the guard tests enforce
+this.
 
 ## Requirements
 
@@ -34,16 +36,33 @@ for the analysis, SciPy and pytest for the tests only.
 | `src/groupseq/demo.py` | Generator of synthetic demonstration inputs |
 | `src/groupseq/provenance.py`, `snapshot.py`, `tables.py`, `config.py` | Run records, a collected copy of result tables, deterministic reading and writing, settings |
 | `config/pipeline.json` | Every analysis setting: column map, coding rules, grids, sizes, seeds, decision rules |
-| `config/paths.example.json`, `config/paths.demo.json` | Path settings for restricted exports and for the demonstration |
+| `config/paths.example.json`, `config/paths.demo.json`, `config/paths.data.json` | Path settings for other exports, for the demonstration and for the released records |
 | `provenance/` | Column map, input digests and one manifest per recorded run |
-| `tests/` | Unit tests, release-boundary tests and reproducibility tests |
+| `data/` | The analysed records and the outputs of the recorded runs; see `data/README.md` |
+| `tests/` | Unit tests, release-boundary tests, data-release tests and reproducibility tests |
 
 ## Tests
 
     python -m pytest
 
-Tests that need the restricted records or stored outputs are skipped where
-those are absent, as in a fresh copy.
+Tests that need a local path file or the working folder of a recorded run are
+skipped where those are absent, as in a fresh copy. The tests of the data
+release run in a fresh copy.
+
+## Data
+
+    python -m pytest tests/test_data_release.py
+
+checks every file under `data/` against the recorded digests and produces the
+recorded tables of the data stages and of the application again from the
+released records. To run the stages by hand on these records, copy
+`config/paths.data.json` to `config/paths.local.json` and run:
+
+    python run_stage.py all
+    python run_stage.py application
+
+The tables go to `work/release/`, which is ignored. `data/README.md`
+describes the files.
 
 ## Demonstration on synthetic inputs
 
@@ -99,12 +118,13 @@ cell. Cells of the controlled grids and of the network grid depend on the
 configuration and the seed alone, so they can be reproduced without any data.
 The calibrated cells take a transition matrix and the sequence lengths from
 the coded records. Run on the synthetic inputs they execute, but they do not
-reproduce the recorded runs.
+reproduce the recorded runs. The released records under `data/` are the ones
+the recorded runs were calibrated on.
 
 ## Provenance
 
 `provenance/` records how the reported runs were made and nothing about what
-they found:
+they found; what they read and wrote is under `data/`:
 
 - `column_map.json`: the column map and value map through which records were
   read;

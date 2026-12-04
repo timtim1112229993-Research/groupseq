@@ -1,0 +1,15 @@
+{
+  "cells": 363,
+  "cells_by_arm": {
+    "calibrated_new": 3,
+    "controlled_new": 270,
+    "opposing": 90
+  },
+  "seed": 20261124,
+  "size": {
+    "permutations": 4999,
+    "replications": 2000,
+    "resamples": 1999
+  },
+  "trial": false
+}

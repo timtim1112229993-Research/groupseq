@@ -1,0 +1,25 @@
+record_id,class,group,time_local,stage,record_type,trigger,reason
+A-R0023,A,12,2026-06-25 10:07:29,0,OPERATION,DWELL,teacher_test_group
+A-R0024,A,12,2026-06-25 10:07:32,0,DECISION,IDLE,teacher_test_group
+A-R0029,A,12,2026-06-25 10:18:39,0,OPERATION,DWELL,teacher_test_group
+A-R0030,A,12,2026-06-25 10:18:42,0,DECISION,IDLE,teacher_test_group
+A-R0031,A,12,2026-06-25 10:28:04,0,OPERATION,DWELL,teacher_test_group
+A-R0032,A,12,2026-06-25 10:28:07,0,DECISION,IDLE,teacher_test_group
+A-R0033,A,12,2026-06-25 10:29:07,0,OPERATION,DWELL,teacher_test_group
+A-R0034,A,12,2026-06-25 10:29:09,0,DECISION,IDLE,teacher_test_group
+A-R0082,A,12,2026-06-25 10:42:18,0,OPERATION,DWELL,teacher_test_group
+A-R0083,A,12,2026-06-25 10:42:21,0,DECISION,IDLE,teacher_test_group
+A-R0281,A,12,2026-06-25 11:24:11,0,DECISION,NEXT,teacher_test_group
+A-R0283,A,12,2026-06-25 11:24:17,0,DECISION,NEXT,teacher_test_group
+A-R0312,A,12,2026-06-25 11:28:34,0,OPERATION,DWELL,teacher_test_group
+A-R0313,A,12,2026-06-25 11:28:37,0,DECISION,IDLE,teacher_test_group
+A-R0319,A,12,2026-06-25 11:52:46,0,OPERATION,DWELL,teacher_test_group
+A-R0320,A,12,2026-06-25 11:52:48,0,DECISION,IDLE,teacher_test_group
+A-R0321,A,12,2026-06-25 11:53:49,0,OPERATION,DWELL,teacher_test_group
+A-R0322,A,12,2026-06-25 11:53:53,0,DECISION,IDLE,teacher_test_group
+A-R0323,A,2,2026-07-16 14:34:47,3,DECISION,HELP,outside_session_window
+A-R0324,A,2,2026-07-16 14:34:49,3,OPERATION,HELP_OP,outside_session_window
+A-R0325,A,2,2026-07-16 14:35:37,3,OPERATION,DWELL,outside_session_window
+A-R0326,A,2,2026-07-16 14:35:42,3,DECISION,IDLE,outside_session_window
+A-R0327,A,2,2026-07-16 14:45:36,3,OPERATION,DWELL,outside_session_window
+A-R0328,A,2,2026-07-16 14:45:43,3,DECISION,IDLE,outside_session_window

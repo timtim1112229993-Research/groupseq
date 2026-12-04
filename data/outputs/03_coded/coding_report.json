@@ -1,0 +1,89 @@
+{
+  "analysis_codes": {
+    "ASK_OFF": 41,
+    "ASK_ON": 45,
+    "HELP_PROBE": 21,
+    "HELP_SCAFFOLD": 134,
+    "IDLE_PROBE": 62,
+    "IDLE_RELEASE": 20,
+    "IDLE_SCAFFOLD": 154,
+    "NEXT_PROBE": 43,
+    "NEXT_RELEASE": 8,
+    "NEXT_SCAFFOLD": 18,
+    "OTHER": 6,
+    "REMINDER": 24,
+    "UPTAKE": 26
+  },
+  "cases": 23,
+  "cases_by_class": {
+    "A": 11,
+    "B": 12
+  },
+  "events": 602,
+  "families": {
+    "ASK": 86,
+    "HELP": 155,
+    "IDLE": 241,
+    "NEXT": 70,
+    "REMINDER": 24,
+    "UPTAKE": 26
+  },
+  "fine_codes_observed": 15,
+  "fine_codes_pooled": {
+    "IDLE_REDIRECT": 3,
+    "IDLE_UNANSWERED": 2,
+    "NEXT_REDIRECT": 1
+  },
+  "longest_case_share_of_events": 0.2276,
+  "network_nodes": {
+    "ASK_OFF": 41,
+    "ASK_ON": 45,
+    "HELP": 155,
+    "IDLE_PROBE": 62,
+    "IDLE_RELEASE": 20,
+    "IDLE_SCAFFOLD": 154,
+    "NEXT": 70,
+    "UPTAKE": 26,
+    "not_a_node": 29
+  },
+  "sequence_length": {
+    "A": {
+      "max": 32,
+      "median": 16.0,
+      "min": 6,
+      "sorted": [
+        6,
+        9,
+        11,
+        11,
+        13,
+        16,
+        18,
+        20,
+        25,
+        25,
+        32
+      ]
+    },
+    "B": {
+      "max": 137,
+      "median": 27.0,
+      "min": 15,
+      "sorted": [
+        15,
+        17,
+        17,
+        22,
+        22,
+        25,
+        29,
+        29,
+        32,
+        33,
+        38,
+        137
+      ]
+    }
+  },
+  "tied_events": 77
+}

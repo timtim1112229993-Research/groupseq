@@ -1,0 +1,114 @@
+{
+  "agent_records": {
+    "by_class_type_trigger": {
+      "A/DECISION/HELP": 18,
+      "A/DECISION/IDLE": 111,
+      "A/DECISION/NEXT": 32,
+      "A/OPERATION/DWELL": 111,
+      "A/OPERATION/HELP_OP": 18,
+      "A/OPERATION/REMINDER": 4,
+      "A/OPERATION/SCAFFOLD_OP": 8,
+      "A/QUESTION/ASK": 26,
+      "B/DECISION/HELP": 138,
+      "B/DECISION/IDLE": 138,
+      "B/DECISION/NEXT": 40,
+      "B/OPERATION/DWELL": 140,
+      "B/OPERATION/HELP_OP": 138,
+      "B/OPERATION/REMINDER": 20,
+      "B/OPERATION/SCAFFOLD_OP": 18,
+      "B/QUESTION/ASK": 60
+    },
+    "file_order_is_time_order": {
+      "A": true,
+      "B": true
+    }
+  },
+  "device_export": {
+    "B/device": {
+      "by_class_session": {
+        "A": {
+          "events": 6,
+          "events_inside_window": 0,
+          "runs": 1
+        },
+        "B": {
+          "events": 0,
+          "events_inside_window": 0,
+          "runs": 2
+        }
+      },
+      "events": 348,
+      "events_other_sessions": 342,
+      "runs": 8,
+      "used": false
+    }
+  },
+  "inputs": {
+    "A/agent_all": {
+      "columns": 13,
+      "rows": 328
+    },
+    "A/agent_logs": {
+      "columns": 12,
+      "rows": 161
+    },
+    "A/groups": {
+      "columns": 9,
+      "rows": 12
+    },
+    "A/process": {
+      "columns": 9,
+      "rows": 569
+    },
+    "A/quiz_wrong": {
+      "columns": 10,
+      "rows": 4
+    },
+    "A/stats": {
+      "stage_submissions": 43
+    },
+    "B/agent_all": {
+      "columns": 13,
+      "rows": 692
+    },
+    "B/agent_logs": {
+      "columns": 12,
+      "rows": 316
+    },
+    "B/groups": {
+      "columns": 9,
+      "rows": 12
+    },
+    "B/process": {
+      "columns": 9,
+      "rows": 712
+    },
+    "B/quiz_wrong": {
+      "columns": 10,
+      "rows": 20
+    },
+    "B/stats": {
+      "stage_submissions": 83
+    }
+  },
+  "tables": {
+    "agent_records": {
+      "rows": 1020
+    },
+    "decision_log": {
+      "rows": 477
+    },
+    "group_summary": {
+      "rows": 24
+    },
+    "quiz_errors": {
+      "rows": 24
+    },
+    "stage_fields": {
+      "rows": 1281
+    },
+    "stage_records": {
+      "rows": 126
+    }
+  }
+}
