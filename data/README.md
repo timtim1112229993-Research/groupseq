@@ -37,12 +37,12 @@ byte for byte, as the digests show.
 The exports are in Chinese, as collected. `provenance/column_map.json` gives
 the neutral column name for every header and the neutral label for every
 coded value; the tables under `outputs/01_ingest/` are the same records under
-those names. Free-text cells are kept as written. Some cells hold links to
-images that groups uploaded during the session; the images are not part of
-this release and the links no longer resolve.
+those names. Free-text cells are kept as typed, including off-task remarks.
+Some cells hold links to images that groups uploaded during the session; the
+images are not part of this release and the links no longer resolve.
 
-Groups are numbered within a class and no person is named. A case such as
-`A03` is group 3 of class A.
+Groups are numbered within a class, and the exports have no field for the
+name of a person. A case such as `A03` is group 3 of class A.
 
 ## Running the data stages on these records
 
